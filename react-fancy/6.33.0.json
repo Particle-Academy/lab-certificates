@@ -6,16 +6,16 @@
         "laravel-jobs",
         "passkeys"
     ],
-    "commit": "59d359fa18ecf3360f69eb62c9ea858298b8e012",
+    "commit": "4ec11310771fa92097fb7ed7913e4576a4d657fb",
     "ecosystem": "npm",
-    "issued_at": "2026-12-19T05:12:20Z",
+    "issued_at": "2026-12-19T18:47:37Z",
     "judged": "full",
     "key_id": "ed25519:d89aa165109da56c",
     "known_red": [
         {
             "finding": "S11",
             "result": "clean",
-            "run_id": 1823,
+            "run_id": 1851,
             "test": "test-65"
         }
     ],
@@ -23,132 +23,132 @@
     "model_lanes": "counted",
     "package": "react-fancy",
     "paid_runs": 1,
-    "signature": "1KlCKBsJmKDtNcluu6ZdSth7FhYrDx3eOCNqF/Q17rf11JmREDWWF1WdjKzdPp2Rtcbxeoeobm1ps2Qn3KsgBw==",
+    "signature": "WxXBLeEaSjJrJjkr4pPJw9uMok631smZuD/pkz22ZkfGPs7xo8zpKotdjZJtSOtDvsHapV0wt3C+QOQvhcZRDA==",
     "tests": [
         {
             "id": "test-7",
             "result": "pass",
-            "run_id": 1840
+            "run_id": 1868
         },
         {
             "id": "test-51",
             "result": "pass",
-            "run_id": 1813
+            "run_id": 1841
         },
         {
             "id": "test-53",
             "result": "pass",
-            "run_id": 1814
+            "run_id": 1842
         },
         {
             "id": "test-55",
             "result": "pass",
-            "run_id": 1815
+            "run_id": 1843
         },
         {
             "id": "test-56",
             "result": "pass",
-            "run_id": 1816
+            "run_id": 1844
         },
         {
             "id": "test-58",
             "result": "pass",
-            "run_id": 1817
+            "run_id": 1845
         },
         {
             "id": "test-59",
             "result": "pass",
-            "run_id": 1818
+            "run_id": 1846
         },
         {
             "id": "test-60",
             "result": "pass",
-            "run_id": 1819
+            "run_id": 1847
         },
         {
             "id": "test-62",
             "result": "pass",
-            "run_id": 1820
+            "run_id": 1848
         },
         {
             "id": "test-63",
             "result": "pass",
-            "run_id": 1821
+            "run_id": 1849
         },
         {
             "id": "test-64",
             "result": "pass",
-            "run_id": 1822
+            "run_id": 1850
         },
         {
             "id": "test-66",
             "result": "pass",
-            "run_id": 1824
+            "run_id": 1852
         },
         {
             "id": "test-67",
             "result": "pass",
-            "run_id": 1825
+            "run_id": 1853
         },
         {
             "id": "test-68",
             "result": "pass",
-            "run_id": 1826
+            "run_id": 1854
         },
         {
             "id": "test-69",
             "result": "pass",
-            "run_id": 1827
+            "run_id": 1855
         },
         {
             "id": "test-70",
             "result": "pass",
-            "run_id": 1828
+            "run_id": 1856
         },
         {
             "id": "test-71",
             "result": "pass",
-            "run_id": 1829
+            "run_id": 1857
         },
         {
             "id": "test-72",
             "result": "pass",
-            "run_id": 1830
+            "run_id": 1858
         },
         {
             "id": "test-79",
             "result": "pass",
-            "run_id": 1831
+            "run_id": 1859
         },
         {
             "id": "test-80",
             "result": "pass",
-            "run_id": 1832
+            "run_id": 1860
         },
         {
             "id": "test-81",
             "result": "pass",
-            "run_id": 1833
+            "run_id": 1861
         },
         {
             "id": "test-89",
             "result": "pass",
-            "run_id": 1839
+            "run_id": 1867
         },
         {
             "id": "test-95",
             "result": "pass",
-            "run_id": 1835
+            "run_id": 1863
         },
         {
             "id": "test-105",
             "result": "pass",
-            "run_id": 1836
+            "run_id": 1864
         },
         {
             "id": "test-113",
             "result": "pass",
-            "run_id": 1837
+            "run_id": 1865
         }
     ],
     "v": 1,
