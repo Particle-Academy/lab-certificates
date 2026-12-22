@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "git-adapter-github"
+    ],
+    "commit": "f0defa4585f877dcb6b84a0c3c5c1dd5dd09d753",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-22T07:10:21Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "8df3d0778abeb2e3ddbfa4a938627fbfc1deb8ff",
+    "model_lanes": "counted",
+    "package": "fancy-git-github-js",
+    "paid_runs": 0,
+    "signature": "Q2gpMXThQZRv6PEBDu73ksMEPGEynJj4a1e+I7oDObWs3w2zw65jcu39yHf9iAS+FgQ4P7v1eV2UTSzxU1QQBQ==",
+    "tests": [
+        {
+            "id": "test-106",
+            "result": "pass",
+            "run_id": 1958
+        }
+    ],
+    "v": 1,
+    "version": "0.4.1"
+}
