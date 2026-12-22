@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "1c6c7105537f2c273ba51de6adb7e115aa6c543e",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-22T07:44:40Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "8df3d0778abeb2e3ddbfa4a938627fbfc1deb8ff",
+    "model_lanes": "counted",
+    "package": "fancy-sign-ui",
+    "paid_runs": 0,
+    "signature": "SnwnVCyDd2vwgXFe+nJicMUvqThz2VEkUmXC68O+aqx7yi0eUpQIh6cEVKTVc5NuxvIJptuKmpuOw8+TBzXXAw==",
+    "tests": [
+        {
+            "id": "test-95",
+            "result": "pass",
+            "run_id": 1961
+        }
+    ],
+    "v": 1,
+    "version": "0.9.0"
+}
