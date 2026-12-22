@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "git-adapter-bitbucket"
+    ],
+    "commit": "52789fb2abd0a30dcde7feffeb1745a087f9feae",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-22T07:10:30Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "8df3d0778abeb2e3ddbfa4a938627fbfc1deb8ff",
+    "model_lanes": "counted",
+    "package": "fancy-git-bitbucket-js",
+    "paid_runs": 0,
+    "signature": "JlE8DFlNtTi40//ivgfgTF2XhSRmBzUhxJgpruYhTcfy7BEbOXZLwCQZWi7Ge3j1SO6l5PetDyNB8y/J/DJ+Cg==",
+    "tests": [
+        {
+            "id": "test-104",
+            "result": "pass",
+            "run_id": 1957
+        }
+    ],
+    "v": 1,
+    "version": "0.3.1"
+}
