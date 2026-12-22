@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "git-adapter-bitbucket"
+    ],
+    "commit": "0441fe421fb778e4f33e450e715539c401e280a7",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-22T07:10:13Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "8df3d0778abeb2e3ddbfa4a938627fbfc1deb8ff",
+    "model_lanes": "counted",
+    "package": "fancy-git-bitbucket-php",
+    "paid_runs": 0,
+    "signature": "pVaVfOENG8LNy+mnfceiTwoQnlVM0HeWvWYRnWsL6NyRgFrodGI0DCBfBY458m0fr8qg3koLKyGCu6LUNmmzBA==",
+    "tests": [
+        {
+            "id": "test-104",
+            "result": "pass",
+            "run_id": 1957
+        }
+    ],
+    "v": 1,
+    "version": "0.3.1"
+}
