@@ -1,0 +1,30 @@
+{
+    "benchmarks": [
+        "passkeys"
+    ],
+    "commit": "dc8437f715cc43994fc0dcaf08d1d5a8744f143c",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-22T14:48:23Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "8df3d0778abeb2e3ddbfa4a938627fbfc1deb8ff",
+    "model_lanes": "counted",
+    "package": "fancy-passkeys-js",
+    "paid_runs": 0,
+    "signature": "yhYCNUqUntzgIBTtxG42v2corAnXXAWAuv5kJ64iBKI/V8L8IVBmDyK7VBQm2A5GTZ5ra/mfVratdRt7BR1ODw==",
+    "tests": [
+        {
+            "id": "test-79",
+            "result": "pass",
+            "run_id": 1968
+        },
+        {
+            "id": "test-80",
+            "result": "pass",
+            "run_id": 1969
+        }
+    ],
+    "v": 1,
+    "version": "0.4.0"
+}
