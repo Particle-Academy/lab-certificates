@@ -1,0 +1,37 @@
+{
+    "benchmarks": [
+        "cowork",
+        "cowork-node",
+        "human-plus-copilot"
+    ],
+    "commit": "4842b093dab7a0202009b9d79d72776130d587ab",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-22T21:51:55Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "0ba4e0c649ee5b019140eff6081b490087991e2c",
+    "model_lanes": "counted",
+    "package": "agent-integrations",
+    "paid_runs": 0,
+    "signature": "Zd0qYN5yk/YIJC5LiheT0JFUlkuk7cI2J2tYM5lBn9E0X3t04dzMXz9t/Dm7JbCFb/iyut9XUvGmii3PemXvDA==",
+    "tests": [
+        {
+            "id": "test-71",
+            "result": "pass",
+            "run_id": 1996
+        },
+        {
+            "id": "test-87",
+            "result": "pass",
+            "run_id": 1999
+        },
+        {
+            "id": "test-88",
+            "result": "pass",
+            "run_id": 2001
+        }
+    ],
+    "v": 1,
+    "version": "0.70.1"
+}
