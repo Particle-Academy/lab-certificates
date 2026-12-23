@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "cowork"
+    ],
+    "commit": "3edf23e28eeb04d9572d7cd98b76a3b75d061790",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-23T15:33:35Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "f47a2162eb4918e0a37bf6c83d84d00b5a980075",
+    "model_lanes": "counted",
+    "package": "fancy-cowork-php",
+    "paid_runs": 0,
+    "signature": "hC/bc4C762Rg9TgC9cfVZlthrpclxsU2VwtvYMmQeXT4P/a5ULBjCGouYkP8lzSSR8vnqpsBng1XpLYP70ocCA==",
+    "tests": [
+        {
+            "id": "test-87",
+            "result": "pass",
+            "run_id": 2100
+        }
+    ],
+    "v": 1,
+    "version": "0.6.1"
+}
