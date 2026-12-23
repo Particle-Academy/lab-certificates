@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "afaf90d17a5d27a2494ff93a76417c38e4b016f7",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-23T19:48:41Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "5a0c9d8a279646c9fdb4eaf68ae8faa2e057def5",
+    "model_lanes": "counted",
+    "package": "fancy-seo-js",
+    "paid_runs": 0,
+    "signature": "MCUb0OYu3muErHr3quPic8JnlNUMCwBQbFRrcGhJ2oIKgGabTCaQMfu8Xf1rYUGg8JzIVEgZWdhc77V4/S9lDg==",
+    "tests": [
+        {
+            "id": "test-124",
+            "result": "pass",
+            "run_id": 2115
+        }
+    ],
+    "v": 1,
+    "version": "0.1.0"
+}
