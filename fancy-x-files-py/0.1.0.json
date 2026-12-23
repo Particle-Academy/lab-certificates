@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "23e41ceee388e98c14bdc208dbef6724da21e285",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-23T16:12:16Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "5b6f22cdf23ef40118affcfd0bfb87411a3d8c55",
+    "model_lanes": "counted",
+    "package": "fancy-x-files-py",
+    "paid_runs": 0,
+    "signature": "Q6KACVgIT1XKbED0UDXPn0EbGapfP3TmpnDiOF7UPm5SpqSh5GJevg857oEsiw6SFa0uDZum2WRYo66P3NVBAA==",
+    "tests": [
+        {
+            "id": "test-122",
+            "result": "pass",
+            "run_id": 2102
+        }
+    ],
+    "v": 1,
+    "version": "0.1.0"
+}
