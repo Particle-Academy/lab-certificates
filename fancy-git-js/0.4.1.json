@@ -1,0 +1,42 @@
+{
+    "benchmarks": [
+        "git-adapter-bitbucket",
+        "git-adapter-github",
+        "git-adapter-gitlab"
+    ],
+    "commit": "63adff11d6f3ec7b4e973ca8f2b24b663e3d6632",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-23T20:36:02Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "cbebdf7462259b256649a7338304ba8c524954a7",
+    "model_lanes": "counted",
+    "package": "fancy-git-js",
+    "paid_runs": 0,
+    "signature": "yPXue7x31+i+afcMi1y6RRsZUPpMfVkFkd2SKWwXQpVeGBGzZL8QMD1AlRFpdMtcImNIePN4zNwQBFaqe7YABQ==",
+    "tests": [
+        {
+            "id": "test-103",
+            "result": "pass",
+            "run_id": 2121
+        },
+        {
+            "id": "test-104",
+            "result": "pass",
+            "run_id": 2122
+        },
+        {
+            "id": "test-106",
+            "result": "pass",
+            "run_id": 2123
+        },
+        {
+            "id": "test-125",
+            "result": "pass",
+            "run_id": 2124
+        }
+    ],
+    "v": 1,
+    "version": "0.4.1"
+}
