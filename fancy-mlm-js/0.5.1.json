@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "2f8eae5933a4b6c95401e507c7c619d890472d29",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-23T16:09:29Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "5b6f22cdf23ef40118affcfd0bfb87411a3d8c55",
+    "model_lanes": "counted",
+    "package": "fancy-mlm-js",
+    "paid_runs": 0,
+    "signature": "O8E5TrxWlN93SB4ueQWYfkO4GGCwOdy3fuxJcc7fQozsNhXIU10TgXqDINqi0WG16YXXxIl1i7aAbsA5XCqOAA==",
+    "tests": [
+        {
+            "id": "test-123",
+            "result": "pass",
+            "run_id": 2103
+        }
+    ],
+    "v": 1,
+    "version": "0.5.1"
+}
