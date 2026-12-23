@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "git-adapter-gitlab"
+    ],
+    "commit": "ed55fddc7ee7d68cfcf2bfaa22e8e7f71c1be603",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-23T20:40:42Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "cbebdf7462259b256649a7338304ba8c524954a7",
+    "model_lanes": "counted",
+    "package": "fancy-git-gitlab-js",
+    "paid_runs": 0,
+    "signature": "UO1xKBn8BPWp00cViXeDoI43pJ2Yl/8Nja5ki69dMZgNAF+evT9p9bMNG6spIr+MuzcFqXN8Atm2NXP9R5PIBg==",
+    "tests": [
+        {
+            "id": "test-103",
+            "result": "pass",
+            "run_id": 2121
+        }
+    ],
+    "v": 1,
+    "version": "0.3.4"
+}
