@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "10d05a74a72fae792ef1e71b203ac3b64f509b4e",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-23T14:37:32Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "f47a2162eb4918e0a37bf6c83d84d00b5a980075",
+    "model_lanes": "counted",
+    "package": "fancy-inertia-server-js",
+    "paid_runs": 0,
+    "signature": "ydZbym19Kjw06peDizxX4FvQyN7IIu8GYvzyYvqOQyM7eNfk3E9zhvIF2gar+C1/JqfQZOWqpsmx3/Q4faXaCQ==",
+    "tests": [
+        {
+            "id": "test-121",
+            "result": "pass",
+            "run_id": 2073
+        }
+    ],
+    "v": 1,
+    "version": "0.1.0"
+}
