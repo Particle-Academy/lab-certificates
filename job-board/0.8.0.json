@@ -1,0 +1,118 @@
+{
+    "benchmarks": [
+        "charlotte-full-kit",
+        "laravel-jobs"
+    ],
+    "commit": "58ea347e7e70e7129870fd3b2bad5eecf3ca2082",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-23T00:17:06Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [
+        {
+            "finding": "S11",
+            "result": "clean",
+            "run_id": 2012,
+            "test": "test-65"
+        }
+    ],
+    "lab_commit": "0ba4e0c649ee5b019140eff6081b490087991e2c",
+    "model_lanes": "counted",
+    "package": "job-board",
+    "paid_runs": 0,
+    "signature": "iDg1IK1VsFBjmWCLyVYoirL/mSFjgQba6mJGNSO700KJIUeyNXYdAyJZTRtgQh47kUsJrt0S9BUiBqAisGFFCQ==",
+    "tests": [
+        {
+            "id": "test-51",
+            "result": "pass",
+            "run_id": 2002
+        },
+        {
+            "id": "test-53",
+            "result": "pass",
+            "run_id": 2003
+        },
+        {
+            "id": "test-55",
+            "result": "pass",
+            "run_id": 2004
+        },
+        {
+            "id": "test-56",
+            "result": "pass",
+            "run_id": 2005
+        },
+        {
+            "id": "test-58",
+            "result": "pass",
+            "run_id": 2006
+        },
+        {
+            "id": "test-59",
+            "result": "pass",
+            "run_id": 2007
+        },
+        {
+            "id": "test-60",
+            "result": "pass",
+            "run_id": 2008
+        },
+        {
+            "id": "test-62",
+            "result": "pass",
+            "run_id": 2009
+        },
+        {
+            "id": "test-63",
+            "result": "pass",
+            "run_id": 2010
+        },
+        {
+            "id": "test-64",
+            "result": "pass",
+            "run_id": 2011
+        },
+        {
+            "id": "test-66",
+            "result": "pass",
+            "run_id": 2013
+        },
+        {
+            "id": "test-67",
+            "result": "pass",
+            "run_id": 2014
+        },
+        {
+            "id": "test-68",
+            "result": "pass",
+            "run_id": 2015
+        },
+        {
+            "id": "test-69",
+            "result": "pass",
+            "run_id": 2016
+        },
+        {
+            "id": "test-70",
+            "result": "pass",
+            "run_id": 2017
+        },
+        {
+            "id": "test-72",
+            "result": "pass",
+            "run_id": 2019
+        },
+        {
+            "id": "test-81",
+            "result": "pass",
+            "run_id": 2021
+        },
+        {
+            "id": "test-105",
+            "result": "pass",
+            "run_id": 2022
+        }
+    ],
+    "v": 1,
+    "version": "0.8.0"
+}
