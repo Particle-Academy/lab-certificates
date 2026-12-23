@@ -2,9 +2,9 @@
     "benchmarks": [
         "charlotte-full-kit"
     ],
-    "commit": "ec7093cef1029def77273e4d6a8d7734030d39fe",
+    "commit": "6ae452c91a810449bec8548a4bddfa29e1a80f26",
     "ecosystem": "npm",
-    "issued_at": "2026-12-23T21:20:13Z",
+    "issued_at": "2026-12-23T21:41:44Z",
     "judged": "full",
     "key_id": "ed25519:d89aa165109da56c",
     "known_red": [
@@ -19,7 +19,7 @@
     "model_lanes": "counted",
     "package": "fancy-git-ui",
     "paid_runs": 0,
-    "signature": "jjEsmamsDgHnB8I+vL3Q/3ZhZE24xVus+6YK6m/cS2J4IYcMboR1ISvxc9igyj+4GuG0ggdl6mPuO5tdPHQTAQ==",
+    "signature": "oTSSTxaA/PuUQTmAr70sBY7qCxNJ+82ACm/26LtFJhEklXTtBKN+RyesBcrCHYVv41yWjmYmdlzjjY36KbXxCQ==",
     "tests": [
         {
             "id": "test-51",
@@ -104,7 +104,7 @@
         {
             "id": "test-81",
             "result": "pass",
-            "run_id": 2143
+            "run_id": 2144
         }
     ],
     "v": 1,
