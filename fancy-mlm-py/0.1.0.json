@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "f472638ed65058bb48e1bc7b3e76907be1b545e0",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-23T16:12:16Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "5b6f22cdf23ef40118affcfd0bfb87411a3d8c55",
+    "model_lanes": "counted",
+    "package": "fancy-mlm-py",
+    "paid_runs": 0,
+    "signature": "WTP0/yVs7OwVvIRR2WcaxvqiklcOnqsFj8iHj+oNy0Kt2LnYvm+7UNlsVqKx0u/yhBcl2aqXsv0KTyENI06BAw==",
+    "tests": [
+        {
+            "id": "test-123",
+            "result": "pass",
+            "run_id": 2103
+        }
+    ],
+    "v": 1,
+    "version": "0.1.0"
+}
