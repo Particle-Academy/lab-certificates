@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "2c128c85fe2d29eb099321aef7d945c3e8f92b66",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-23T06:18:49Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "c6f1c3be8d62716b046f26c758007715a96f22bd",
+    "model_lanes": "counted",
+    "package": "fancy-inertia-server",
+    "paid_runs": 0,
+    "signature": "jAizARvyLiSzl47DYrmRqFUSnI3ezE+aUdLsiMXK36rSwC4FyoFL3VM75WEp84UDNKEkOHvddgBp3Kdod7iRAA==",
+    "tests": [
+        {
+            "id": "test-119",
+            "result": "pass",
+            "run_id": 2047
+        }
+    ],
+    "v": 1,
+    "version": "0.3.0"
+}
