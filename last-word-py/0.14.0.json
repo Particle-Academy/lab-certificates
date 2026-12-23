@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "a0cbc438df89d4d509ff39f8bce4a12c6ec8cf2a",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-23T16:55:16Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "5b6f22cdf23ef40118affcfd0bfb87411a3d8c55",
+    "model_lanes": "counted",
+    "package": "last-word-py",
+    "paid_runs": 1,
+    "signature": "55ZkNPoy85nII6WnYJ92rTJMeDgPj5hkAom7FMWbyRCKjXe4m82yTbL+DZXNgRPwepJhrviMWBR7z0THhSEKCg==",
+    "tests": [
+        {
+            "id": "test-24",
+            "result": "pass",
+            "run_id": 2109
+        }
+    ],
+    "v": 1,
+    "version": "0.14.0"
+}
