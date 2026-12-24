@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "vitest: 47 passed",
+        "tsc: clean",
+        "build: ok"
+    ],
+    "commit": "b07c94420d3232289b41fe9993072017d521db08",
+    "issued_at": "2026-12-24T10:02:56Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "1bb7db87e19dfcce377ebecb42d6c4c029e4c725",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-artboard",
+    "reason": "The built-in HTML sanitizer no longer misses four kinds of active content.",
+    "signature": "/7PNWwNnswcmd2gf6F7dDtocPVjlJoH49OUKHUqxx+keJJXC5wOH60wqs6o4QNyktqwd2IWHUgEZIWLvenXNBA==",
+    "v": 1,
+    "version": "0.2.3"
+}
