@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "1c8dd7505daa6e22a1ffde2487e359250c0560a0",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-24T00:09:46Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "6eee671230686ca7dfd568dc90be411f1f24e390",
+    "model_lanes": "counted",
+    "package": "fancy-passkeys-py",
+    "paid_runs": 0,
+    "signature": "IZ4zIQggzdAbgeGGtEV6su9Z6pvZFMvzninLqiVpegAiuKMkvXDJr0fS7gUfazUZbwQYxqNxIsQrw14MuLmTBw==",
+    "tests": [
+        {
+            "id": "test-128",
+            "result": "pass",
+            "run_id": 2146
+        }
+    ],
+    "v": 1,
+    "version": "0.1.0"
+}
