@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "vitest: 184 passed",
+        "tsc: clean",
+        "build: ok"
+    ],
+    "commit": "e576dbdcd4262dd0cadeffe9533f916e00aef2a4",
+    "issued_at": "2026-12-24T10:02:48Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "1bb7db87e19dfcce377ebecb42d6c4c029e4c725",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "react-fancy",
+    "reason": "Content rendered on a server is sanitised, three ways past the browser sanitiser are closed, and render extensions get clean attributes.",
+    "signature": "aMmmkPi9iFTW1bNwv1q7XR/Luvh6jc82g7YKB/i22xLhSC2OtxuZ844OoktolTYHpd/rY6cPIZOtN6kaTZLEBg==",
+    "v": 1,
+    "version": "4.19.2"
+}
