@@ -1,0 +1,61 @@
+{
+    "benchmarks": [],
+    "commit": "2f597db28df02e92e7ad40a1eeb392036625e9b1",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-24T01:13:08Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "816952924f92ce46e07c833133d13366ff8b1790",
+    "model_lanes": "counted",
+    "package": "fancy-map",
+    "paid_runs": 0,
+    "retired_coverage": [
+        {
+            "from": "test-52",
+            "replacement": "map-consumer-v1",
+            "rulings": [
+                "owner 2026-11-12, migration 2026_11_12_000200",
+                "q_1433774f-9580-4e6e-8465-1c8ffa2644f6"
+            ],
+            "test": "test-66"
+        },
+        {
+            "from": "test-54",
+            "replacement": "map-consumer-v1",
+            "rulings": [
+                "owner 2026-11-12, migration 2026_11_12_000200",
+                "q_1433774f-9580-4e6e-8465-1c8ffa2644f6"
+            ],
+            "test": "test-67"
+        },
+        {
+            "from": "test-57",
+            "replacement": "map-consumer-v1",
+            "rulings": [
+                "owner 2026-11-12, migration 2026_11_12_000200",
+                "q_1433774f-9580-4e6e-8465-1c8ffa2644f6"
+            ],
+            "test": "test-68"
+        },
+        {
+            "from": "test-61",
+            "replacement": "map-consumer-v1",
+            "rulings": [
+                "owner 2026-11-12, migration 2026_11_12_000200",
+                "q_1433774f-9580-4e6e-8465-1c8ffa2644f6"
+            ],
+            "test": "test-69"
+        }
+    ],
+    "signature": "Jdu3g+o+yD7S+dKqfNngsvHnMrt7gwjZKZIpUfygZBW/1KsPu3MeHjFQ1X/FTiRx3aDPBCtMNAQ+OkZ1sacsCA==",
+    "tests": [
+        {
+            "id": "test-129",
+            "result": "pass",
+            "run_id": 2148
+        }
+    ],
+    "v": 1,
+    "version": "0.3.0"
+}
