@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "86c12eb9327d7284e45065876ebe875da75bbef0",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-24T13:46:57Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "de3274937d66d83c342872eea25bb95a98785107",
+    "model_lanes": "counted",
+    "package": "fancy-term-host",
+    "paid_runs": 0,
+    "signature": "xbVmm7zJgPfCrlDtYxq3Z+13fRHHIHYWJPEfFU65PSOmwVbxLVQ4KWctrfgfPbsAsvXJp/embQwIZZwLFaKrDw==",
+    "tests": [
+        {
+            "id": "test-131",
+            "result": "pass",
+            "run_id": 2236
+        }
+    ],
+    "v": 1,
+    "version": "0.13.1"
+}
