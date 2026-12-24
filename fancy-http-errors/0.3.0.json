@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "http-guard"
+    ],
+    "commit": "8e2ee2e5ff262f35c50f6ade5fbea459480783c8",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-24T13:28:06Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "8a46c4d35c9fed4b7a3be31a8ea1b94ea57735d4",
+    "model_lanes": "counted",
+    "package": "fancy-http-errors",
+    "paid_runs": 0,
+    "signature": "wWLXsFHmYj0nbTU0Ybhyz6rrwLmY0GIVKVykddnZ5NXJA1M/AIJC7sWx0sbd/YEcZhSIkP6++OKopOpwRaHDCA==",
+    "tests": [
+        {
+            "id": "test-99",
+            "result": "pass",
+            "run_id": 2235
+        }
+    ],
+    "v": 1,
+    "version": "0.3.0"
+}
