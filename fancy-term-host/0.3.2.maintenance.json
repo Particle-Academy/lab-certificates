@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "vitest: 140 passed, 6 skipped",
+        "tsc: exit 0",
+        "build: exit 0"
+    ],
+    "commit": "7bf795dde16b096560c0d755ccf4ed3b375c32e5",
+    "issued_at": "2026-12-24T13:48:16Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "de3274937d66d83c342872eea25bb95a98785107",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-term-host",
+    "reason": "Shell startup files are private to the user, and values written into service files are escaped.",
+    "signature": "kWpGTAnm2XhD2CW+s6Z6H8jqxq48xzmQoD1V97j175ZZn8ITkv5np2MEcyUTVGsYObWFsBVuoU+6jjq0ICAWBw==",
+    "v": 1,
+    "version": "0.3.2"
+}
