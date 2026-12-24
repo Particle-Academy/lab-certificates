@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "7a49c01cd3cadf812f2831004208df30a93e465f",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-24T14:10:14Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "de3274937d66d83c342872eea25bb95a98785107",
+    "model_lanes": "counted",
+    "package": "fancy-sign-php",
+    "paid_runs": 0,
+    "signature": "cs3BrypwwO8WkiAC9ZDt5fs2O71s+XGZmSZZdTpFNF64XO7cdUhIDflMmjFAfZ/ppCRt4Jkd8JPyWHvUDlwUDQ==",
+    "tests": [
+        {
+            "id": "test-95",
+            "result": "pass",
+            "run_id": 2238
+        }
+    ],
+    "v": 1,
+    "version": "0.7.2"
+}
