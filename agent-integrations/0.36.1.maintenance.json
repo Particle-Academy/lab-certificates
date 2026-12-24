@@ -1,0 +1,20 @@
+{
+    "checks": [
+        "vitest: 176 passed",
+        "tsc: exit 0",
+        "eslint: exit 0",
+        "build: exit 0"
+    ],
+    "commit": "ddd4aba2235d4c7d63dfda2b01b7d1923126c768",
+    "issued_at": "2026-12-24T12:53:40Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "8a46c4d35c9fed4b7a3be31a8ea1b94ea57735d4",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "agent-integrations",
+    "reason": "Relay transports: start() opens one channel only, and nothing runs, opens or is sent after close().",
+    "signature": "QC3/+4Cvx4le4SAO75JrsEeke2Q/w4aCyVS4odQzpBy7PmPLQygjCBvXLHg/arIwIk24JdXu2wcRwvp8weqXDg==",
+    "v": 1,
+    "version": "0.36.1"
+}
