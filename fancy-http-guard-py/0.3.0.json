@@ -4,7 +4,7 @@
     ],
     "commit": "1006bf7f4bf795c273ebe00cd2770fd32ad68031",
     "ecosystem": "pypi",
-    "issued_at": "2026-12-24T13:28:50Z",
+    "issued_at": "2026-12-24T13:33:22Z",
     "judged": "full",
     "key_id": "ed25519:d89aa165109da56c",
     "known_red": [],
@@ -12,7 +12,7 @@
     "model_lanes": "counted",
     "package": "fancy-http-guard-py",
     "paid_runs": 0,
-    "signature": "lW27Um9/jG7ohrQPlb0BwjB9GWsuAE6L2lKsay1C3M51MHl1+lmHcTxdF+M9A4s9PiAM8cMxBixNhU2wEus9Bg==",
+    "signature": "lWrt/23vYDqdx/0zhq6LmycSwUEu5is/BnoMOaOarYf27pePkMbqoU3eWP/COxgGNCEicPsmE0t/FrEJQwDMBQ==",
     "tests": [
         {
             "id": "test-99",
