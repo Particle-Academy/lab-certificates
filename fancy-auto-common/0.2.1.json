@@ -1,0 +1,30 @@
+{
+    "benchmarks": [
+        "human-plus-copilot"
+    ],
+    "commit": "6cbb268eefebe0c66808501022964ff7f44f9f1c",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-24T01:05:07Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "fb91d2e9761aca773caddbdc044632ac4d32838f",
+    "model_lanes": "counted",
+    "package": "fancy-auto-common",
+    "paid_runs": 0,
+    "signature": "mStfcUF4r+cVKAywG1769LB5/MMCDnOG6rmZguHpqA99D6fLLQpzyqdp6eXkGhqjRnj0I+TzWlhHcIRfQDThBA==",
+    "tests": [
+        {
+            "id": "test-7",
+            "result": "pass",
+            "run_id": 2149
+        },
+        {
+            "id": "test-71",
+            "result": "pass",
+            "run_id": 2150
+        }
+    ],
+    "v": 1,
+    "version": "0.2.1"
+}
