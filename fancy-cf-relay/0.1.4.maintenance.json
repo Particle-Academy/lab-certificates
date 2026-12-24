@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "vitest: 37 passed",
+        "tsc: exit 0",
+        "build: exit 0"
+    ],
+    "commit": "bc0b33e57c51311b8a179e383fd364425d2fa022",
+    "issued_at": "2026-12-24T12:54:18Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "8a46c4d35c9fed4b7a3be31a8ea1b94ea57735d4",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-cf-relay",
+    "reason": "Relay channel: start() works once, and nothing opens, fires or is posted after stop().",
+    "signature": "XqM5VzsoFudKbZVwlkT7dXgTdmc2vhevrYeGOKhrasO3VrpIEwtkWwwcHpSpZXr2iKzOKQ6IW6wAFCs0B7+oBg==",
+    "v": 1,
+    "version": "0.1.4"
+}
