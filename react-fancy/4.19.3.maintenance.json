@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "vitest: 192 passed",
+        "tsc: clean",
+        "build: ok"
+    ],
+    "commit": "a1c6fbe5e841692e4443f321f3a5eb87b68e4040",
+    "issued_at": "2026-12-24T10:07:29Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "1bb7db87e19dfcce377ebecb42d6c4c029e4c725",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "react-fancy",
+    "reason": "Content rendered on a server is sanitised, three ways past the browser sanitiser are closed, and render extensions get clean attributes. Replaces the unmaintained clsx with our own code.",
+    "signature": "ppBxMMwUownCHaW3magdhqyZNeri+mIhM8kfP/pMdZ2fTzeKLNPIPUvCtjCxKsahqT2F4O9uK2wO4Wc7F0qbBw==",
+    "v": 1,
+    "version": "4.19.3"
+}
