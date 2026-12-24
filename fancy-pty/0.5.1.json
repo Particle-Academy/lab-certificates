@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "385558e7a3a0239997525f404257e317bf6192a3",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-24T13:46:31Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "de3274937d66d83c342872eea25bb95a98785107",
+    "model_lanes": "counted",
+    "package": "fancy-pty",
+    "paid_runs": 0,
+    "signature": "/g+sJHh6E056TE0hFJpdKiybyeYMyN/SUeGxczl7OBupH9ex4bLbhrTe147ljHQBMySInLoXvfideI+8k3HcAg==",
+    "tests": [
+        {
+            "id": "test-132",
+            "result": "pass",
+            "run_id": 2237
+        }
+    ],
+    "v": 1,
+    "version": "0.5.1"
+}
