@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "923a1d282685b15c4c3aafeff65c8c82f64fc230",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-24T12:23:34Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "8a46c4d35c9fed4b7a3be31a8ea1b94ea57735d4",
+    "model_lanes": "counted",
+    "package": "agent-flo",
+    "paid_runs": 0,
+    "signature": "qu5GeWn8Q+wdUVRynN/m+zdDVG5DV1yUOFp5rtyDy6iTgP/M+OZ7/HL2naW6Fx6vEK4/ppaPmxDyrnNbuBCMBg==",
+    "tests": [
+        {
+            "id": "test-130",
+            "result": "pass",
+            "run_id": 2226
+        }
+    ],
+    "v": 1,
+    "version": "0.2.0"
+}
