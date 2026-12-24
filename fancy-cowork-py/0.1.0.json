@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "499dae8804c8228f10001b379ff43f49d7744560",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-24T00:10:38Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "6eee671230686ca7dfd568dc90be411f1f24e390",
+    "model_lanes": "counted",
+    "package": "fancy-cowork-py",
+    "paid_runs": 0,
+    "signature": "BRAzFUN29Gf6ewfgg8MOCY5dGYv8AlPsQOjUBhkM8h6Njgd4KP6+u6LOSgJHB7kjJjOPDx8lfwwItAubr18HCA==",
+    "tests": [
+        {
+            "id": "test-127",
+            "result": "pass",
+            "run_id": 2147
+        }
+    ],
+    "v": 1,
+    "version": "0.1.0"
+}
