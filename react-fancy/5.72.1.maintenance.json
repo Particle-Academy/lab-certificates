@@ -1,0 +1,20 @@
+{
+    "checks": [
+        "vitest: 1545 passed",
+        "tsc: clean",
+        "build: ok",
+        "third-party allowlist: passed"
+    ],
+    "commit": "6cf64a916793bda30f5bf5908aa62db6b1bd6565",
+    "issued_at": "2026-12-25T06:11:21Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "7efdc2199303a8250417a4b3d621b63655a06830",
+    "lab_tests": 0,
+    "line": "5",
+    "package": "react-fancy",
+    "reason": "Backport of the released 6.x content sanitiser fixes to the 5.x line (owner, q_f04cf003-cba5-4a14-8b85-34971296ae6a)",
+    "signature": "L3tG5y2VEahfzjS6BWrvRsDBPf5TWO3v13YLbog9VjWxDwPU8BkUCGgDOamnT79aKDWUTcXfVuMAvP6dkmpFCQ==",
+    "v": 1,
+    "version": "5.72.1"
+}
