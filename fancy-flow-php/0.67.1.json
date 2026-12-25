@@ -1,0 +1,63 @@
+{
+    "benchmarks": [],
+    "commit": "3dc8adcd71c7b489e8d67c9c7e7520ac368bd6b2",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-25T19:49:31Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "f5a1ff8b61911caa0af50cf221919c35faeddc03",
+    "model_lanes": "counted",
+    "package": "fancy-flow-php",
+    "paid_runs": 8,
+    "signature": "VwojKu1+6I/EQmBUXBhAWEr8xBhVOpFHV8jYCJ973besx6BPhxbpC8hHJQVkYmiANPOLa2YgRzVfrweQrTq/AA==",
+    "tests": [
+        {
+            "id": "test-7",
+            "result": "pass",
+            "run_id": 2317
+        },
+        {
+            "id": "test-8",
+            "result": "pass",
+            "run_id": 2328
+        },
+        {
+            "id": "test-9",
+            "result": "pass",
+            "run_id": 2319
+        },
+        {
+            "id": "test-10",
+            "result": "pass",
+            "run_id": 2320
+        },
+        {
+            "id": "test-11",
+            "result": "pass",
+            "run_id": 2321
+        },
+        {
+            "id": "test-12",
+            "result": "pass",
+            "run_id": 2316
+        },
+        {
+            "id": "test-13",
+            "result": "pass",
+            "run_id": 2322
+        },
+        {
+            "id": "test-14",
+            "result": "pass",
+            "run_id": 2323
+        },
+        {
+            "id": "test-116",
+            "result": "pass",
+            "run_id": 2324
+        }
+    ],
+    "v": 1,
+    "version": "0.67.1"
+}
