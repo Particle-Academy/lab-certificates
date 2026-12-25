@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "b7fd30eeec1cd7f8eda90472605b1dda8d7f340f",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-25T07:41:52Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "d6809b5ba05f7519198fc217fb561605f89fb29a",
+    "model_lanes": "counted",
+    "package": "fancy-hash-chain",
+    "paid_runs": 0,
+    "signature": "5PBNHZtxBGpDmy1sLHb1wUK08RfZY+y3FtPjq/B8hAjn5IaZiu810uK5cM/Co6ZqaXCJdL46JGlF64wBFG58AA==",
+    "tests": [
+        {
+            "id": "test-134",
+            "result": "pass",
+            "run_id": 2310
+        }
+    ],
+    "v": 1,
+    "version": "0.1.0"
+}
