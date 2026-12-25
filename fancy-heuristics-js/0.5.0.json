@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "dcfc7b6f8eb83476f6cec93eacb2569b023dd3de",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-25T10:46:55Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "f5a1ff8b61911caa0af50cf221919c35faeddc03",
+    "model_lanes": "counted",
+    "package": "fancy-heuristics-js",
+    "paid_runs": 0,
+    "signature": "7a0fokMLVd7IBXL848wObViNrTVWXuQcp+5/3kx6AoYoF5tVw4mrYnIMnjasg536ZP5/UubtvltGyBda8pM6Bw==",
+    "tests": [
+        {
+            "id": "test-135",
+            "result": "pass",
+            "run_id": 2313
+        }
+    ],
+    "v": 1,
+    "version": "0.5.0"
+}
