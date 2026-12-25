@@ -1,0 +1,35 @@
+{
+    "benchmarks": [
+        "fancy-mlm-php"
+    ],
+    "commit": "d6121374c3cbc413d34177b356c6783c3c0bc423",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-25T05:46:04Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "ca15d0960dce2b88c37ba66007f92386d14e179c",
+    "model_lanes": "counted",
+    "package": "fancy-mlm-php",
+    "paid_runs": 0,
+    "signature": "ckn+B5obY81QtTSNadVleXvOAxtR3zH0mZkgTCsFo1/q9fNQdGgvXvkZwxTWYS+8wxFeOKAoknjPZnwnojYNCA==",
+    "tests": [
+        {
+            "id": "test-110",
+            "result": "pass",
+            "run_id": 1953
+        },
+        {
+            "id": "test-116",
+            "result": "pass",
+            "run_id": 2302
+        },
+        {
+            "id": "test-123",
+            "result": "pass",
+            "run_id": 2103
+        }
+    ],
+    "v": 1,
+    "version": "0.6.1"
+}
