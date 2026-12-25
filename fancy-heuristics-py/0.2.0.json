@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "f16d20d98a4cd6358d9f423f04b0a3f5724ecf77",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-25T17:22:38Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "f5a1ff8b61911caa0af50cf221919c35faeddc03",
+    "model_lanes": "counted",
+    "package": "fancy-heuristics-py",
+    "paid_runs": 0,
+    "signature": "xn5g35a8Cw/JkHnBjFIHbQzJdVZaHhxwdnnoKPRvU3hrQ43+m76T+QblD0JX8YLGCb3dWTWRLEQEE8dtTyk3Ag==",
+    "tests": [
+        {
+            "id": "test-133",
+            "result": "pass",
+            "run_id": 2315
+        }
+    ],
+    "v": 1,
+    "version": "0.2.0"
+}
