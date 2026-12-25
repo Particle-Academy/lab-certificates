@@ -1,0 +1,28 @@
+{
+    "benchmarks": [],
+    "commit": "f6a492ca36a473905c9760cb22b16870478faee4",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-25T08:38:22Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "d6809b5ba05f7519198fc217fb561605f89fb29a",
+    "model_lanes": "counted",
+    "package": "fancy-heuristics",
+    "paid_runs": 0,
+    "signature": "dqV1swlhhpVwE0MmJBlxCoULD6PrI3Gs+hCW36eRw/+uAkTeojqZAj1nc6cILMG112MgHwi0tCo98UUmw5eaBQ==",
+    "tests": [
+        {
+            "id": "test-97",
+            "result": "pass",
+            "run_id": 2311
+        },
+        {
+            "id": "test-116",
+            "result": "pass",
+            "run_id": 2312
+        }
+    ],
+    "v": 1,
+    "version": "0.9.0"
+}
