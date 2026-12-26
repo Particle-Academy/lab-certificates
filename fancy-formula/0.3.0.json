@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "f6ecbaa1c2184246a411712737532d005a633f29",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-26T13:36:23Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "f17fbb96edac5954e5fd505609660a08f875e5b4",
+    "model_lanes": "counted",
+    "package": "fancy-formula",
+    "paid_runs": 0,
+    "signature": "6cLVQiKlOWNRQlhKqCM1wLP0DPQdezBvrcYocKexWVsqjgBWzl/VACbOoRs148UxIsfvezpRhClwKWNFJyBgBw==",
+    "tests": [
+        {
+            "id": "test-126",
+            "result": "pass",
+            "run_id": 2534
+        }
+    ],
+    "v": 1,
+    "version": "0.3.0"
+}
