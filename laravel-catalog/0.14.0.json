@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "ade8965b1b112940ba05cbc314f51dd371527c99",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-26T10:10:28Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "93141285e63719dac255c65592a2c9517487c975",
+    "model_lanes": "counted",
+    "package": "laravel-catalog",
+    "paid_runs": 0,
+    "signature": "DCgrmRDQKSNhTcLUtkJVcsVKggqjwlvzBPoMlgQA2wt/90kXzg4TlHLDAJ9zr4B7EZZ02x/S0USZcRCyFeLaDQ==",
+    "tests": [
+        {
+            "id": "test-146",
+            "result": "pass",
+            "run_id": 2498
+        }
+    ],
+    "v": 1,
+    "version": "0.14.0"
+}
