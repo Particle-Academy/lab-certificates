@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "http-guard"
+    ],
+    "commit": "f8a65f859aadbb004b3afb7ceeb656904893b123",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-26T09:32:33Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "323b290cef3c353adf0dbe510273440ac6901e3a",
+    "model_lanes": "counted",
+    "package": "fancy-http-guard-py",
+    "paid_runs": 0,
+    "signature": "qhLmApggVzLnswCy5i/uF5TtrGEEM4zhCVr5RdSElldHVW/DA5H54mXAoAqroEDIV0OQhVxqtztT72Kj/+Y0Cw==",
+    "tests": [
+        {
+            "id": "test-99",
+            "result": "pass",
+            "run_id": 2476
+        }
+    ],
+    "v": 1,
+    "version": "0.4.0"
+}
