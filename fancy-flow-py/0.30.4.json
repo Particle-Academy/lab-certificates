@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "b566e5d30808fb8b520386c62c2d5242437f1739",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-26T06:56:35Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "323b290cef3c353adf0dbe510273440ac6901e3a",
+    "model_lanes": "counted",
+    "package": "fancy-flow-py",
+    "paid_runs": 1,
+    "signature": "2jSuqMm3GpRj2OwzGn36qwO93EXFuHxDcmD+yTczxQigdCrv5BZAn4Pxp5tA1kz2K7JPy9d5/Z2rJ2LSpVUNBg==",
+    "tests": [
+        {
+            "id": "test-7",
+            "result": "pass",
+            "run_id": 2420
+        }
+    ],
+    "v": 1,
+    "version": "0.30.4"
+}
