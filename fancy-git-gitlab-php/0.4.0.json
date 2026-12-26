@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "git-adapter-gitlab"
+    ],
+    "commit": "6933e40b21740d6039376f10a66585ca430fe335",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-26T13:18:23Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "f17fbb96edac5954e5fd505609660a08f875e5b4",
+    "model_lanes": "counted",
+    "package": "fancy-git-gitlab-php",
+    "paid_runs": 0,
+    "signature": "PyVs1/aCuK+ibojZV3EANmnz3/5aoQkjS4VahWfEI6rPz6WJxGtKLp8tyAss88cE8vJ3gHdaEyGz4ay4H6YFDQ==",
+    "tests": [
+        {
+            "id": "test-103",
+            "result": "pass",
+            "run_id": 2532
+        }
+    ],
+    "v": 1,
+    "version": "0.4.0"
+}
