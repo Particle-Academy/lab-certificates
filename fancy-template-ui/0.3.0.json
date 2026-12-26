@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "65b63a483849a105bb6a1c4d849250d65c2d6f29",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-26T08:44:40Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "323b290cef3c353adf0dbe510273440ac6901e3a",
+    "model_lanes": "counted",
+    "package": "fancy-template-ui",
+    "paid_runs": 0,
+    "signature": "raoB76CAAp4RKUfYPmxggPVoyVMYr7v+OZxXBVdaZX8drgiBfFIC2lqm8HMMfbmE18FrIcH17J88dOWqfouRBQ==",
+    "tests": [
+        {
+            "id": "test-113",
+            "result": "pass",
+            "run_id": 2433
+        }
+    ],
+    "v": 1,
+    "version": "0.3.0"
+}
