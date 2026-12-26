@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "bf45be4e5dfe6ea51718f055fa206dcbcc278b9a",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-26T10:10:39Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "93141285e63719dac255c65592a2c9517487c975",
+    "model_lanes": "counted",
+    "package": "fancy-features-py",
+    "paid_runs": 0,
+    "signature": "4/lzWpLdCCkkVk3XOs7t0cOeqtLINwBFWg6NiUBVxvuzUqwvo4LzqGkZI4SMzFhaUwzSG4Y8OgdvvwlDf29pDA==",
+    "tests": [
+        {
+            "id": "test-144",
+            "result": "pass",
+            "run_id": 2500
+        }
+    ],
+    "v": 1,
+    "version": "0.2.1"
+}
