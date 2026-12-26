@@ -1,0 +1,58 @@
+{
+    "benchmarks": [],
+    "commit": "b96cbe807c60a3f240440822881209f56573bc37",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-26T07:19:08Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "323b290cef3c353adf0dbe510273440ac6901e3a",
+    "model_lanes": "counted",
+    "package": "fancy-flow-mcp",
+    "paid_runs": 8,
+    "signature": "vfCxAhs7oWRYbEREZ3EN2xak9Tym7UGfCwPzdsRzQanRDtZlLVCsPFEaS9CmH1XkAiWYwiXkjzJDMGsIfHhZAQ==",
+    "tests": [
+        {
+            "id": "test-7",
+            "result": "pass",
+            "run_id": 2420
+        },
+        {
+            "id": "test-8",
+            "result": "pass",
+            "run_id": 2421
+        },
+        {
+            "id": "test-9",
+            "result": "pass",
+            "run_id": 2422
+        },
+        {
+            "id": "test-10",
+            "result": "pass",
+            "run_id": 2423
+        },
+        {
+            "id": "test-11",
+            "result": "pass",
+            "run_id": 2424
+        },
+        {
+            "id": "test-12",
+            "result": "pass",
+            "run_id": 2425
+        },
+        {
+            "id": "test-13",
+            "result": "pass",
+            "run_id": 2426
+        },
+        {
+            "id": "test-14",
+            "result": "pass",
+            "run_id": 2427
+        }
+    ],
+    "v": 1,
+    "version": "0.7.0"
+}
