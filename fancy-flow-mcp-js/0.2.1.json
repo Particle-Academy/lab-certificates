@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "4c2ac113cb681d72fd56352d080e0c46694107dd",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-26T10:12:49Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "93141285e63719dac255c65592a2c9517487c975",
+    "model_lanes": "counted",
+    "package": "fancy-flow-mcp-js",
+    "paid_runs": 0,
+    "signature": "Zbt9PBZcmhc2/Mpfe8elAIhqBuFe8Ukg14dFcWKE/MOcbHix6e7PgY6aRmVFBR20n6E5j3TcG0Zpzxs/N5gsBw==",
+    "tests": [
+        {
+            "id": "test-142",
+            "result": "pass",
+            "run_id": 2502
+        }
+    ],
+    "v": 1,
+    "version": "0.2.1"
+}
