@@ -1,0 +1,45 @@
+{
+    "benchmarks": [
+        "laravel-courses"
+    ],
+    "commit": "daad31cfe56c01c796fea417162edd1fd88e94df",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-26T00:38:55Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "9054ac515796caf0bf973138ac105d7735381a7f",
+    "model_lanes": "counted",
+    "package": "fine-print",
+    "paid_runs": 0,
+    "signature": "CGPZR/QP+qBFTFpgKVPs3M1fln6YQLGKoAakhY+nQpz02CNLIp/MgOYsQUsFc+DHkZXvkofAoPEtFzjPfu9MCw==",
+    "tests": [
+        {
+            "id": "test-95",
+            "result": "pass",
+            "run_id": 2392
+        },
+        {
+            "id": "test-109",
+            "result": "pass",
+            "run_id": 2391
+        },
+        {
+            "id": "test-112",
+            "result": "pass",
+            "run_id": 1280
+        },
+        {
+            "id": "test-113",
+            "result": "pass",
+            "run_id": 2393
+        },
+        {
+            "id": "test-116",
+            "result": "pass",
+            "run_id": 2394
+        }
+    ],
+    "v": 1,
+    "version": "0.9.0"
+}
