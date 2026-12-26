@@ -1,0 +1,14 @@
+{
+    "v": 1,
+    "kind": "certificate-revocation",
+    "revoked": true,
+    "package": "fancy-flow-mcp-js",
+    "version": "0.2.0",
+    "commit": "f0764426eebe61187437676502f8404df132ffaa",
+    "certificate_sha256": "082499c04f748651208dca613d751efa1c346bea8f3c8d300661b74d982e1dca",
+    "reason": "Certified by mistake: 0.2.0 shipped on 2026-09-14 from 119a9b97; this commit is released as 0.2.1",
+    "issued_at": "2026-12-26T10:12:04Z",
+    "lab_commit": "93141285e63719dac255c65592a2c9517487c975",
+    "key_id": "ed25519:d89aa165109da56c",
+    "signature": "Cmc5iof/pPwTH7tYSaAAAgrxMS+uWaEFQHvpr6urAWa0bdnFeoG5OGq27fXfzDylWVGR1SNGdwlBhy4Cx+FFBw=="
+}
