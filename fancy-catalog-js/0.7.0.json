@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "ff466844c182b5114adcc147206f431d46fd56a9",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-26T10:10:22Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "93141285e63719dac255c65592a2c9517487c975",
+    "model_lanes": "counted",
+    "package": "fancy-catalog-js",
+    "paid_runs": 0,
+    "signature": "l+6DeFiP6VmDQLH4aFMTed+iUI1YqYDKRI46C7oaLUCF6E4yFxxpE6GxU3R8XmBmnpfW0ohQnPH7uxRtwOc2AA==",
+    "tests": [
+        {
+            "id": "test-145",
+            "result": "pass",
+            "run_id": 2497
+        }
+    ],
+    "v": 1,
+    "version": "0.7.0"
+}
