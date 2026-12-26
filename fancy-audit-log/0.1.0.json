@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "audit-log"
+    ],
+    "commit": "031a750a7860f92aa1f8f4134da1c84809eeb246",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-26T00:31:54Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "9054ac515796caf0bf973138ac105d7735381a7f",
+    "model_lanes": "counted",
+    "package": "fancy-audit-log",
+    "paid_runs": 0,
+    "signature": "iLF6XkNJuQhd7K2x8NxHzdxY6hcKnYM8mAtTzKMbWwUfyq/g0UAYFQ1/xLchUCXUMdaAvjTmKVT+w+/N8Za7Dw==",
+    "tests": [
+        {
+            "id": "test-139",
+            "result": "pass",
+            "run_id": 2389
+        }
+    ],
+    "v": 1,
+    "version": "0.1.0"
+}
