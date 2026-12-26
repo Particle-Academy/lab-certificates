@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "a983140766fe8392c249a4c3ee69c412ae8920a9",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-26T12:54:58Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "f17fbb96edac5954e5fd505609660a08f875e5b4",
+    "model_lanes": "counted",
+    "package": "fancy-screens",
+    "paid_runs": 0,
+    "signature": "FDJEBFnB/MGA0vgCO0G4oqCCtLpm+3i+9MDO7ZolcmlzSKgsb/Cv6ZMRFuV3VP4YZJwHovcd5PWPmrjPrW94Dw==",
+    "tests": [
+        {
+            "id": "test-120",
+            "result": "pass",
+            "run_id": 2524
+        }
+    ],
+    "v": 1,
+    "version": "0.7.3"
+}
