@@ -2,22 +2,22 @@
     "benchmarks": [
         "audit-log"
     ],
-    "commit": "031a750a7860f92aa1f8f4134da1c84809eeb246",
+    "commit": "bc325e340098090e6bb6db6e82223b931f8d3b59",
     "ecosystem": "packagist",
-    "issued_at": "2026-12-26T00:31:54Z",
+    "issued_at": "2026-12-26T09:32:57Z",
     "judged": "full",
     "key_id": "ed25519:d89aa165109da56c",
     "known_red": [],
-    "lab_commit": "9054ac515796caf0bf973138ac105d7735381a7f",
+    "lab_commit": "323b290cef3c353adf0dbe510273440ac6901e3a",
     "model_lanes": "counted",
     "package": "fancy-audit-log",
     "paid_runs": 0,
-    "signature": "iLF6XkNJuQhd7K2x8NxHzdxY6hcKnYM8mAtTzKMbWwUfyq/g0UAYFQ1/xLchUCXUMdaAvjTmKVT+w+/N8Za7Dw==",
+    "signature": "xhaUm02OBYNWDfnIGKjuSo5AfDDhBDfVNl0QUrWziu67Ic3CB3M9yHmyKWDnmvt8s4C63GVbFS6tP2mHjtBkBw==",
     "tests": [
         {
             "id": "test-139",
             "result": "pass",
-            "run_id": 2389
+            "run_id": 2477
         }
     ],
     "v": 1,
