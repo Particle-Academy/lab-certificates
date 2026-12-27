@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "6a7fb2461abb9476b962eaa4407e110ec4debb2b",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-27T08:14:18Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "355e555c4ae0384f700fdfa4f73dff6d3ea67b19",
+    "model_lanes": "counted",
+    "package": "fancy-chat-py",
+    "paid_runs": 0,
+    "signature": "PNyXkK/E5saQ5s0f8PAXfBjaBh4fb3Zx+mVWBMfRG+XtFc66KPcHAVbdY6R3nzz8HTajf4X+jTGEZtp/+M2gBw==",
+    "tests": [
+        {
+            "id": "test-152",
+            "result": "pass",
+            "run_id": 2624
+        }
+    ],
+    "v": 1,
+    "version": "0.1.1"
+}
