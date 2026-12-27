@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "4cecbb8237ef0bc5dee9e1d135ce3c8c8151b4a3",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-27T02:26:03Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "355e555c4ae0384f700fdfa4f73dff6d3ea67b19",
+    "model_lanes": "counted",
+    "package": "fancy-audio",
+    "paid_runs": 0,
+    "signature": "8pp3zwMbc9jaT9OjhI/Kaa0KWtPkIu6A42zUS3NjBZ0PDI0sL0s+7IOecr1BpMbX5EQ5ua2gxENWdTNnI6H+Bw==",
+    "tests": [
+        {
+            "id": "test-148",
+            "result": "pass",
+            "run_id": 2623
+        }
+    ],
+    "v": 1,
+    "version": "0.2.0"
+}
