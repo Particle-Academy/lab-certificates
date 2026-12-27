@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "agent-chat"
+    ],
+    "commit": "73ef0265dd8ab91027e49645f44f72f8c1ecd961",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-27T21:37:48Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "355e555c4ae0384f700fdfa4f73dff6d3ea67b19",
+    "model_lanes": "counted",
+    "package": "fancy-chat-ui",
+    "paid_runs": 0,
+    "signature": "4rKYa+p+p2LfcgsyPRnN0CIq+i4kpa5Lt0NHUCOKE3s1AXkcj33kPB4YVRqYcIi0J7EniEACxEeUoMeMEB5bCg==",
+    "tests": [
+        {
+            "id": "test-89",
+            "result": "pass",
+            "run_id": 2627
+        }
+    ],
+    "v": 1,
+    "version": "0.6.1"
+}
