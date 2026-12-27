@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "human-plus-copilot"
+    ],
+    "commit": "de680a24d2cda077bd27a16b02a00aa5e1570e9b",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-27T00:42:47Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "e4d6e3f173a1a2838802a4b1224f9ecaf3fc4635",
+    "model_lanes": "counted",
+    "package": "fancy-cf-relay",
+    "paid_runs": 0,
+    "signature": "YvkqlC8epLXO8rlpzeTgzPvMFfmIqJsTB3UI5HKyU29wtfJlLbIZuZUDNPSQJYLAar0+99uHTILkNKCNqHoNCw==",
+    "tests": [
+        {
+            "id": "test-71",
+            "result": "pass",
+            "run_id": 2617
+        }
+    ],
+    "v": 1,
+    "version": "0.5.0"
+}
