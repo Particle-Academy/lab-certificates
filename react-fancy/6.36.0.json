@@ -1,0 +1,156 @@
+{
+    "benchmarks": [
+        "agent-chat",
+        "charlotte-full-kit",
+        "human-plus-copilot",
+        "laravel-jobs",
+        "passkeys"
+    ],
+    "commit": "0fc83e0ee0bd85a5ad94afce897ea10e810e1f01",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-28T06:01:46Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [
+        {
+            "finding": "S11",
+            "result": "clean",
+            "run_id": 2755,
+            "test": "test-65"
+        }
+    ],
+    "lab_commit": "a83601790119ace1e370c8c0b72f7c307c48b830",
+    "model_lanes": "counted",
+    "package": "react-fancy",
+    "paid_runs": 0,
+    "signature": "qNMtm3AXePc4tyUnnt4VYpAmzREKotQPDb1qqLvQ8dnBpEKQup+puoj9gpvPdN4n39QgulJW3obWQJwA0zkWAg==",
+    "tests": [
+        {
+            "id": "test-51",
+            "result": "pass",
+            "run_id": 2745
+        },
+        {
+            "id": "test-53",
+            "result": "pass",
+            "run_id": 2746
+        },
+        {
+            "id": "test-55",
+            "result": "pass",
+            "run_id": 2747
+        },
+        {
+            "id": "test-56",
+            "result": "pass",
+            "run_id": 2748
+        },
+        {
+            "id": "test-58",
+            "result": "pass",
+            "run_id": 2749
+        },
+        {
+            "id": "test-59",
+            "result": "pass",
+            "run_id": 2750
+        },
+        {
+            "id": "test-60",
+            "result": "pass",
+            "run_id": 2751
+        },
+        {
+            "id": "test-62",
+            "result": "pass",
+            "run_id": 2752
+        },
+        {
+            "id": "test-63",
+            "result": "pass",
+            "run_id": 2753
+        },
+        {
+            "id": "test-64",
+            "result": "pass",
+            "run_id": 2754
+        },
+        {
+            "id": "test-66",
+            "result": "pass",
+            "run_id": 2756
+        },
+        {
+            "id": "test-67",
+            "result": "pass",
+            "run_id": 2757
+        },
+        {
+            "id": "test-68",
+            "result": "pass",
+            "run_id": 2758
+        },
+        {
+            "id": "test-69",
+            "result": "pass",
+            "run_id": 2759
+        },
+        {
+            "id": "test-70",
+            "result": "pass",
+            "run_id": 2760
+        },
+        {
+            "id": "test-71",
+            "result": "pass",
+            "run_id": 2761
+        },
+        {
+            "id": "test-72",
+            "result": "pass",
+            "run_id": 2743
+        },
+        {
+            "id": "test-79",
+            "result": "pass",
+            "run_id": 2762
+        },
+        {
+            "id": "test-80",
+            "result": "pass",
+            "run_id": 2763
+        },
+        {
+            "id": "test-81",
+            "result": "pass",
+            "run_id": 2744
+        },
+        {
+            "id": "test-89",
+            "result": "pass",
+            "run_id": 2764
+        },
+        {
+            "id": "test-95",
+            "result": "pass",
+            "run_id": 2765
+        },
+        {
+            "id": "test-105",
+            "result": "pass",
+            "run_id": 2766
+        },
+        {
+            "id": "test-113",
+            "result": "pass",
+            "run_id": 2767
+        },
+        {
+            "id": "test-128",
+            "result": "pass",
+            "run_id": 2768
+        }
+    ],
+    "v": 1,
+    "version": "6.36.0"
+}
