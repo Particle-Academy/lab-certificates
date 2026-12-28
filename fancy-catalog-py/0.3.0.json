@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "e98b1e9fe7e885a8c8818b1db9ae9d085f7c0378",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-28T08:05:40Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "a83601790119ace1e370c8c0b72f7c307c48b830",
+    "model_lanes": "counted",
+    "package": "fancy-catalog-py",
+    "paid_runs": 0,
+    "signature": "smibgJKBCpSlgBZCHAcl97bTWXwGW+t8viDEV7tVgwzZ0knzZ2d8lQbMjSDhCiT0FfM2gK/62o43DrO8aSe+BQ==",
+    "tests": [
+        {
+            "id": "test-143",
+            "result": "pass",
+            "run_id": 2812
+        }
+    ],
+    "v": 1,
+    "version": "0.3.0"
+}
