@@ -3,114 +3,114 @@
         "charlotte-full-kit",
         "human-plus-copilot"
     ],
-    "commit": "ca785474bc3b4d5a549b142ea6ddab194d9a6aeb",
+    "commit": "e1b6eff2957bf2cd1f919f6accb54a1441d2022b",
     "ecosystem": "npm",
-    "issued_at": "2026-12-28T19:12:27Z",
+    "issued_at": "2026-12-28T19:30:51Z",
     "judged": "full",
     "key_id": "ed25519:d89aa165109da56c",
     "known_red": [
         {
             "finding": "S11",
             "result": "clean",
-            "run_id": 2918,
+            "run_id": 2936,
             "test": "test-65"
         }
     ],
-    "lab_commit": "ac6efc52910ff8a2de0196510d05458ef4fa1e2f",
+    "lab_commit": "adfda1fc9f79440695754f10c42f83f99e2694c0",
     "model_lanes": "counted",
     "package": "fancy-inertia",
     "paid_runs": 0,
-    "signature": "DwhAS6HnRzrta5GFyAwta3A4wn4pyuIfzAExV/TQSrcf+z7xhi+fryN3bvYFIUTQW/lUg4M0E8VsBweVBjQNAg==",
+    "signature": "7hDDxNtaQMnAy+fsDo36SFuFGNTk/v/1t6PFrSWEFN1+3jUWhroNbR4Fm2B23z61bAVtbxmNjMOeFSiYRZb1Cw==",
     "tests": [
         {
             "id": "test-51",
             "result": "pass",
-            "run_id": 2934
+            "run_id": 2935
         },
         {
             "id": "test-53",
             "result": "pass",
-            "run_id": 2917
+            "run_id": 2937
         },
         {
             "id": "test-55",
             "result": "pass",
-            "run_id": 2920
+            "run_id": 2940
         },
         {
             "id": "test-56",
             "result": "pass",
-            "run_id": 2922
+            "run_id": 2942
         },
         {
             "id": "test-58",
             "result": "pass",
-            "run_id": 2924
+            "run_id": 2944
         },
         {
             "id": "test-59",
             "result": "pass",
-            "run_id": 2926
+            "run_id": 2946
         },
         {
             "id": "test-60",
             "result": "pass",
-            "run_id": 2928
+            "run_id": 2948
         },
         {
             "id": "test-62",
             "result": "pass",
-            "run_id": 2929
+            "run_id": 2949
         },
         {
             "id": "test-63",
             "result": "pass",
-            "run_id": 2931
+            "run_id": 2951
         },
         {
             "id": "test-64",
             "result": "pass",
-            "run_id": 2933
+            "run_id": 2953
         },
         {
             "id": "test-66",
             "result": "pass",
-            "run_id": 2925
+            "run_id": 2945
         },
         {
             "id": "test-67",
             "result": "pass",
-            "run_id": 2927
+            "run_id": 2947
         },
         {
             "id": "test-68",
             "result": "pass",
-            "run_id": 2930
+            "run_id": 2950
         },
         {
             "id": "test-69",
             "result": "pass",
-            "run_id": 2932
+            "run_id": 2952
         },
         {
             "id": "test-70",
             "result": "pass",
-            "run_id": 2919
+            "run_id": 2939
         },
         {
             "id": "test-71",
             "result": "pass",
-            "run_id": 2921
+            "run_id": 2941
         },
         {
             "id": "test-72",
             "result": "pass",
-            "run_id": 2923
+            "run_id": 2943
         },
         {
             "id": "test-81",
             "result": "pass",
-            "run_id": 2916
+            "run_id": 2938
         }
     ],
     "v": 1,
