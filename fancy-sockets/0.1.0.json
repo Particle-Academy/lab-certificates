@@ -1,0 +1,36 @@
+{
+    "benchmarks": [
+        "cowork",
+        "cowork-node"
+    ],
+    "commit": "00f29b4a3956f17f02617eae40d84e6ebff6d372",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-28T18:36:30Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "ac6efc52910ff8a2de0196510d05458ef4fa1e2f",
+    "model_lanes": "counted",
+    "package": "fancy-sockets",
+    "paid_runs": 0,
+    "signature": "1HQ/uBF6fB5BBiY/MajEfl+XsGTLBqFrFLPKypVBApwkQf6vrZjmEKnM4Kg/rKGWzjZrzQeuzDxCHYuvj7lJDw==",
+    "tests": [
+        {
+            "id": "test-136",
+            "result": "pass",
+            "run_id": 2875
+        },
+        {
+            "id": "test-137",
+            "result": "pass",
+            "run_id": 2876
+        },
+        {
+            "id": "test-138",
+            "result": "pass",
+            "run_id": 2877
+        }
+    ],
+    "v": 1,
+    "version": "0.1.0"
+}
