@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "77c8fa836ac9bae0a616fa722e149b4b524deb0d",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-28T01:54:45Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "355e555c4ae0384f700fdfa4f73dff6d3ea67b19",
+    "model_lanes": "counted",
+    "package": "fancy-pwa",
+    "paid_runs": 0,
+    "signature": "0Jn7HounqazMJC6tWbo9gUuu6yHZd+Rtkr1f+7z/BkJXC+kPbKmxawc0wcV4MnfaqtA17WZ7fSvajkU8oUPQAA==",
+    "tests": [
+        {
+            "id": "test-141",
+            "result": "pass",
+            "run_id": 2702
+        }
+    ],
+    "v": 1,
+    "version": "0.3.1"
+}
