@@ -1,0 +1,14 @@
+{
+    "v": 1,
+    "kind": "certificate-revocation",
+    "revoked": true,
+    "package": "fancy-catalog-py",
+    "version": "0.3.0",
+    "commit": "e98b1e9fe7e885a8c8818b1db9ae9d085f7c0378",
+    "certificate_sha256": "b429c89f6d4a02eee43ef3063bdb80b352ea35da184247e0141a07d5e830035a",
+    "reason": "Never tagged: the test fixture pin moved, so the release commit changed",
+    "issued_at": "2026-12-28T08:07:10Z",
+    "lab_commit": "a83601790119ace1e370c8c0b72f7c307c48b830",
+    "key_id": "ed25519:d89aa165109da56c",
+    "signature": "rk1sCF6s3sQH3oUobFEpIrjxvPkCTJs7jtJnH262YdFjJPe5o4HMf3Eizi+kXVzkz6+zXFy32Dh9GrGE9kLpDA=="
+}
