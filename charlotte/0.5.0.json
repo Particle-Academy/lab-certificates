@@ -1,0 +1,72 @@
+{
+    "benchmarks": [
+        "charlotte-website"
+    ],
+    "commit": "0ce7f3930fadec06a414d2c159eb1304561f780f",
+    "ecosystem": "packagist",
+    "excluded_models": [
+        "claude-sonnet-5"
+    ],
+    "issued_at": "2026-12-29T02:34:36Z",
+    "judged": "scored",
+    "judged_ruling": "q_f70eadc9-26a2-4fb1-850d-8a03812e4093",
+    "judged_rulings": [
+        "q_f70eadc9-26a2-4fb1-850d-8a03812e4093"
+    ],
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "b2d4f3d01adc56facfcec2abe3dbca0a3e8d008f",
+    "model_lanes": "counted",
+    "package": "charlotte",
+    "paid_runs": 8,
+    "signature": "tty39w5RaGRgEmIHX58o1mTOpnq1qjiH5N5dJ821WYzLUDkmOuhhFFuwQ0VGFq5wrSYAlbMbYWw8d7UkZpp8Dw==",
+    "tests": [
+        {
+            "id": "test-27",
+            "result": "pass",
+            "run_id": 3048
+        },
+        {
+            "id": "test-29",
+            "result": "pass",
+            "run_id": 3049
+        },
+        {
+            "id": "test-33",
+            "result": "pass",
+            "run_id": 3050
+        },
+        {
+            "id": "test-37",
+            "result": "pass",
+            "run_id": 3051
+        },
+        {
+            "id": "test-39",
+            "result": "pass",
+            "run_id": 2814
+        },
+        {
+            "id": "test-40",
+            "result": "pass",
+            "run_id": 3052
+        },
+        {
+            "id": "test-41",
+            "result": "pass",
+            "run_id": 3053
+        },
+        {
+            "id": "test-44",
+            "result": "pass",
+            "run_id": 3054
+        },
+        {
+            "id": "test-48",
+            "result": "pass",
+            "run_id": 3055
+        }
+    ],
+    "v": 1,
+    "version": "0.5.0"
+}
