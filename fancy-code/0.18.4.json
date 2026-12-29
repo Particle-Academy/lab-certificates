@@ -1,0 +1,112 @@
+{
+    "benchmarks": [
+        "charlotte-full-kit"
+    ],
+    "commit": "7338f99590d4700c8c40c6587cd22833ece658e1",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-29T19:05:38Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [
+        {
+            "finding": "S11",
+            "result": "clean",
+            "run_id": 3236,
+            "test": "test-65"
+        }
+    ],
+    "lab_commit": "d126b8e6df94906b814672d1f2ab12829f2a3957",
+    "model_lanes": "counted",
+    "package": "fancy-code",
+    "paid_runs": 0,
+    "signature": "LrgdCIU2GXEyaPrArtGRW0rWr8+Z1dUfSkRvZVuKpgRLFUaCbXocWuRkPZjFFqSz41K/2vn86WXTJCX0aNfaBQ==",
+    "tests": [
+        {
+            "id": "test-51",
+            "result": "pass",
+            "run_id": 3225
+        },
+        {
+            "id": "test-53",
+            "result": "pass",
+            "run_id": 3239
+        },
+        {
+            "id": "test-55",
+            "result": "pass",
+            "run_id": 3240
+        },
+        {
+            "id": "test-56",
+            "result": "pass",
+            "run_id": 3241
+        },
+        {
+            "id": "test-58",
+            "result": "pass",
+            "run_id": 3242
+        },
+        {
+            "id": "test-59",
+            "result": "pass",
+            "run_id": 3227
+        },
+        {
+            "id": "test-60",
+            "result": "pass",
+            "run_id": 3229
+        },
+        {
+            "id": "test-62",
+            "result": "pass",
+            "run_id": 3231
+        },
+        {
+            "id": "test-63",
+            "result": "pass",
+            "run_id": 3233
+        },
+        {
+            "id": "test-64",
+            "result": "pass",
+            "run_id": 3235
+        },
+        {
+            "id": "test-66",
+            "result": "pass",
+            "run_id": 3228
+        },
+        {
+            "id": "test-67",
+            "result": "pass",
+            "run_id": 3230
+        },
+        {
+            "id": "test-68",
+            "result": "pass",
+            "run_id": 3232
+        },
+        {
+            "id": "test-69",
+            "result": "pass",
+            "run_id": 3234
+        },
+        {
+            "id": "test-70",
+            "result": "pass",
+            "run_id": 3237
+        },
+        {
+            "id": "test-72",
+            "result": "pass",
+            "run_id": 3238
+        },
+        {
+            "id": "test-81",
+            "result": "pass",
+            "run_id": 3226
+        }
+    ],
+    "v": 1,
+    "version": "0.18.4"
+}
