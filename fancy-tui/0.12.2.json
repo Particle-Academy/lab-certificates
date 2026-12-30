@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "52cd9a62d4edb0e881ed1d622e0358b898a36db4",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-30T23:08:16Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "46fc1e600e5d3b37debe4231968dce5e2b1fd2c9",
+    "model_lanes": "counted",
+    "package": "fancy-tui",
+    "paid_runs": 0,
+    "signature": "hBKDMxacYNPBY4HVOooe1mhsi5v0o0YlpQc6IiJiV06OWdXKzkG2ker15WZ0iNOJwcO+AS/x6Mjhc73O/QfjAQ==",
+    "tests": [
+        {
+            "id": "test-147",
+            "result": "pass",
+            "run_id": 3498
+        }
+    ],
+    "v": 1,
+    "version": "0.12.2"
+}
