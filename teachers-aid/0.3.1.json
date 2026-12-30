@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "1b4e5e6cf5d7acfab76e1058ded32bc12c840412",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-30T16:08:18Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "d902913756a3018fe2b76f7c91223a40f10e51d6",
+    "model_lanes": "counted",
+    "package": "teachers-aid",
+    "paid_runs": 0,
+    "signature": "Y+sOkq+3ncVzQTs+1azDJ5voEYN0QBFz+xKub44Ed3VAtnZBuSYh/SmWlAQrD3/jHGcMPITIJrRTMuWhI7UHAg==",
+    "tests": [
+        {
+            "id": "test-161",
+            "result": "pass",
+            "run_id": 3433
+        }
+    ],
+    "v": 1,
+    "version": "0.3.1"
+}
