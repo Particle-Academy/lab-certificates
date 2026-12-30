@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "e5b9a9f09e156d256485a0f059f3acf828b385d0",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-30T19:00:05Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "a57aacd2959372279c87b7d33f21b4144357ddff",
+    "model_lanes": "counted",
+    "package": "react-native-fancy",
+    "paid_runs": 0,
+    "signature": "A+1WAS5bmVDOCwZbn9Jd2YoUdbTC0o2+OgTqsXBBlaOxIBaoCd+Ukr0oEd/t8+DfhZ4+IHAwGdTmvJYFkcQUDA==",
+    "tests": [
+        {
+            "id": "test-162",
+            "result": "pass",
+            "run_id": 3472
+        }
+    ],
+    "v": 1,
+    "version": "0.1.0"
+}
