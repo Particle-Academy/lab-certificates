@@ -1,0 +1,38 @@
+{
+    "benchmarks": [],
+    "commit": "3ab703d4f86d8e99ab80a1529b2d5d2d8f35feb7",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-30T23:39:34Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "46fc1e600e5d3b37debe4231968dce5e2b1fd2c9",
+    "model_lanes": "counted",
+    "package": "holy-sheet",
+    "paid_runs": 4,
+    "signature": "BqUNO9YO0sbIt7+O88fjN+GA6jcKd5utr63XrScG2eEJQYlAzShUGwD25wVRZFheM09dZWtxE7ZnPCtHTENtCw==",
+    "tests": [
+        {
+            "id": "test-15",
+            "result": "pass",
+            "run_id": 3514
+        },
+        {
+            "id": "test-18",
+            "result": "pass",
+            "run_id": 3517
+        },
+        {
+            "id": "test-19",
+            "result": "pass",
+            "run_id": 3515
+        },
+        {
+            "id": "test-20",
+            "result": "pass",
+            "run_id": 3516
+        }
+    ],
+    "v": 1,
+    "version": "2.17.0"
+}
