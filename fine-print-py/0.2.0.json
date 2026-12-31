@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "272f76f58816ae2c25796bf7a00709e7753d59f2",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-31T11:45:42Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "9324396dc143f81e7a1be6be4df6e7f556b660ee",
+    "model_lanes": "counted",
+    "package": "fine-print-py",
+    "paid_runs": 0,
+    "signature": "v0Reqb5nJJH2cWlbT7q/CSYnjeUxYenWWvGhsFoxKl2/twPznmFRB/FD1M9JDOgzUjgNZeFZH9EITK4fnKhXDA==",
+    "tests": [
+        {
+            "id": "test-163",
+            "result": "pass",
+            "run_id": 3712
+        }
+    ],
+    "v": 1,
+    "version": "0.2.0"
+}
