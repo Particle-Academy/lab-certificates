@@ -1,0 +1,30 @@
+{
+    "benchmarks": [
+        "passkeys"
+    ],
+    "commit": "42add341695c785e5b1379a3abefe27564b0ca7c",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-31T22:13:28Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "7584d5f55083813bbe0ae5b1f08b1527d2639be9",
+    "model_lanes": "counted",
+    "package": "fancy-passkeys-php",
+    "paid_runs": 0,
+    "signature": "5KscgpnwZBbqrF34eZC5U6+Xh6jm2bDEY1L5EGDoGSt6ME6YVZH1i3SSgiTbl8DYCq0fFSIQoLjouyYVx70IBw==",
+    "tests": [
+        {
+            "id": "test-79",
+            "result": "pass",
+            "run_id": 3813
+        },
+        {
+            "id": "test-80",
+            "result": "pass",
+            "run_id": 3726
+        }
+    ],
+    "v": 1,
+    "version": "0.5.1"
+}
