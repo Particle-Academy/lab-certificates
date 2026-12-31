@@ -1,0 +1,25 @@
+{
+    "benchmarks": [
+        "http-guard"
+    ],
+    "commit": "85ebe97bd32c28411402b97b4d4fb9a0960bda2a",
+    "ecosystem": "packagist",
+    "issued_at": "2026-12-31T05:34:28Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "46fc1e600e5d3b37debe4231968dce5e2b1fd2c9",
+    "model_lanes": "counted",
+    "package": "fancy-http-guard",
+    "paid_runs": 0,
+    "signature": "pjjyaANkkLAT6o63HA4BPzWodnNy9byKTl+tORG2REWuYhro6L9IzO86WrgDrvqbqD/gjyjOXqlHlEgWZ9RqBA==",
+    "tests": [
+        {
+            "id": "test-99",
+            "result": "pass",
+            "run_id": 3597
+        }
+    ],
+    "v": 1,
+    "version": "0.3.1"
+}
