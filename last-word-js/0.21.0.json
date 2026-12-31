@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "e7591b78c7e3ce245a759e776abdba6f7833c30b",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-31T19:35:26Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "9324396dc143f81e7a1be6be4df6e7f556b660ee",
+    "model_lanes": "counted",
+    "package": "last-word-js",
+    "paid_runs": 1,
+    "signature": "VXTOCglnSMGTsHX34rsddETiBJsuS+UJ1u9GdvappcOQ/e92HIkd8IZGTQXCKveAXWp9Mw4sr494E6eKF37jBw==",
+    "tests": [
+        {
+            "id": "test-24",
+            "result": "pass",
+            "run_id": 3781
+        }
+    ],
+    "v": 1,
+    "version": "0.21.0"
+}
