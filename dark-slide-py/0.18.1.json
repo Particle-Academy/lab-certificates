@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "b2fd84f6626f73905048a5ff60f20d5ee87a8ef3",
+    "ecosystem": "pypi",
+    "issued_at": "2026-12-31T17:34:06Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "9324396dc143f81e7a1be6be4df6e7f556b660ee",
+    "model_lanes": "counted",
+    "package": "dark-slide-py",
+    "paid_runs": 1,
+    "signature": "mBt5HPGObQP1NNhUA0rdxvjXO7VwVCY0sMApLvO1PF9uCw9eZRX0lreaX3M7hb9ruYQyKlnT4WFIvMeEJ8NzDw==",
+    "tests": [
+        {
+            "id": "test-23",
+            "result": "pass",
+            "run_id": 3777
+        }
+    ],
+    "v": 1,
+    "version": "0.18.1"
+}
