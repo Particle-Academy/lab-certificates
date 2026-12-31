@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "a2a8ce81445b136d96ca23d58d8eadd8eab8d0c5",
+    "ecosystem": "npm",
+    "issued_at": "2026-12-31T17:33:11Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "9324396dc143f81e7a1be6be4df6e7f556b660ee",
+    "model_lanes": "counted",
+    "package": "dark-slide-js",
+    "paid_runs": 1,
+    "signature": "JlROLhVBJ9FolhcvlEExIz+/02WTotXKAE6M7CFmbyp22WoAbKxwufWKplQRaNBqazG4XFp6PgLgCQvyqs9IDQ==",
+    "tests": [
+        {
+            "id": "test-23",
+            "result": "pass",
+            "run_id": 3777
+        }
+    ],
+    "v": 1,
+    "version": "0.22.1"
+}
