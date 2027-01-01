@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "tests: 56 passed",
+        "typecheck: clean",
+        "build: passes"
+    ],
+    "commit": "a30f5745e06e4ab4cfdede3cc40bd0214b9b966f",
+    "issued_at": "2027-01-01T14:17:02Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-file-commons",
+    "reason": "Comparing two very large or very different texts could use unlimited time and memory; the work now has one configurable limit",
+    "signature": "HwREjO+qI6x/5bpytc+8s4EXBRvyVMd3Y4SNyHZ6tiSwXEyTqtRxipdrcIpzRTniDr9ywJCYM6rKwGVr25LEDA==",
+    "v": 1,
+    "version": "0.2.1"
+}
