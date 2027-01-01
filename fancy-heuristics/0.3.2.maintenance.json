@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "pest: 215 passed, 675 assertions",
+        "pint: clean",
+        "composer validate --strict: ok"
+    ],
+    "commit": "0da8a9da8abc699fc3c7d790983c463c78b96239",
+    "issued_at": "2027-01-01T15:26:26Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-heuristics",
+    "reason": "Checking a registered site could make the server request private addresses, and page addresses could be stored with one-time secrets in them",
+    "signature": "FhEUFBd4lC7hZIp+aUYEO/qMTzhq4d76QfTkzyFLX+91dAiU/OlZHP2yHUocuhIFajp+uh7Q9+jdUPT/Y1/tBw==",
+    "v": 1,
+    "version": "0.3.2"
+}
