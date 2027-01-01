@@ -1,0 +1,18 @@
+{
+    "checks": [
+        "phpunit: 163 passed, 2 skipped",
+        "composer validate --strict: ok"
+    ],
+    "commit": "721459ff26b7c8bec4a67037024e1cf4c328358b",
+    "issued_at": "2027-01-01T16:15:03Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-git-php",
+    "reason": "A git repository could start its own programs, a diff could read files outside the repository, and messages and proposals could show a password",
+    "signature": "PjGcyiCZzZxo0epabmmCtszB6++HD3tG87+LsW0rJWGXEak7tuO4kYDlkv2KruMEGNAn/5Hk0gd/H/406PU9CA==",
+    "v": 1,
+    "version": "0.2.2"
+}
