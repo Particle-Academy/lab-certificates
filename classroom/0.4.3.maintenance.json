@@ -1,0 +1,21 @@
+{
+    "checks": [
+        "node tests: 39 passed",
+        "types: clean",
+        "lint: clean",
+        "build: passes",
+        "React 18.3.1 packed install: 15 of 15"
+    ],
+    "commit": "6e16cac2c9e93796931850ca62b4c266e1ca48d6",
+    "issued_at": "2027-01-01T16:17:37Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "classroom",
+    "reason": "A lesson video could embed any website, and video and certificate links accepted addresses that are not web addresses",
+    "signature": "U2taEVeitpGrDYRYb61TbTBrk7n4DlwH4FMasEJXzStxdYDFpRecnP/nUqHKGjlqhAL6UXkRDDMEFwjjDT4MDQ==",
+    "v": 1,
+    "version": "0.4.3"
+}
