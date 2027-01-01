@@ -1,0 +1,20 @@
+{
+    "checks": [
+        "vitest: 172 passed, 3 skipped",
+        "typecheck: clean",
+        "lint: clean",
+        "build: passes"
+    ],
+    "commit": "e8de1f5ef420054006647af82978cd507c2c58f3",
+    "issued_at": "2027-01-01T16:16:08Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-git-js",
+    "reason": "A git repository could start its own programs, a diff could read files outside the repository, and messages and proposals could show a password",
+    "signature": "nUj7Xsxz81zKfPQ5NbQTX2h3dDU1PCdLpij31adIskC4988sbaWqYzmjiyxbIgYqW7IEN7hHy4bslEqJhb81BA==",
+    "v": 1,
+    "version": "0.2.2"
+}
