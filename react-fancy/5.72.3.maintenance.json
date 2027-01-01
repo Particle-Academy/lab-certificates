@@ -1,0 +1,20 @@
+{
+    "checks": [
+        "vitest: 1591 passed",
+        "typecheck: clean",
+        "lint: clean",
+        "build: passes"
+    ],
+    "commit": "30c72da86e24a06e0d37a3538ea56b595ca9653f",
+    "issued_at": "2027-01-01T16:56:43Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "5",
+    "package": "react-fancy",
+    "reason": "A source link in ReasonTag accepted addresses that are not web addresses",
+    "signature": "TmzJ5OMUwrXqMLSRYEUE5YQnn8C4h3CbwyW08jxzPNMN+FXMNRGi9vMhikUM1Qd39naytOOWoOL4Y63GWrLqCw==",
+    "v": 1,
+    "version": "5.72.3"
+}
