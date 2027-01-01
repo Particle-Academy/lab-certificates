@@ -1,0 +1,20 @@
+{
+    "checks": [
+        "vitest: 124 passed",
+        "typecheck: clean",
+        "lint: clean",
+        "build: passes"
+    ],
+    "commit": "303a510194b27cc7b8a7ffa008b06f422a90bf21",
+    "issued_at": "2027-01-01T15:52:47Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-passkeys-js",
+    "reason": "A passkey registration could be finished for another account or with a key ID that was not the verified one, and a failed sign-in could mark a key as copied",
+    "signature": "PQCqBOhNhudBj0OqZdMcpeIF6XFXW3cCbAPsOsB15/GKneOeFYup8ZAcBUiYffSaVdXr+8sXLD8VD/qIemwLBg==",
+    "v": 1,
+    "version": "0.1.1"
+}
