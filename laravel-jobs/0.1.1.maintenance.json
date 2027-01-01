@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "pest: 42 passed, 95 assertions",
+        "pint: clean",
+        "composer validate --strict: ok"
+    ],
+    "commit": "4be0e06edf9ec6297541680d0beb1a50453262e4",
+    "issued_at": "2027-01-01T15:11:25Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "laravel-jobs",
+    "reason": "Without a login, a request could name another candidate and act as them, and an employer that was not approved could publish when its approval field was not loaded",
+    "signature": "aBhrnry0S8wMKeZipkZS6way9MdOCZ/a53XSCVlBCrlmRoQEBgeYbi0H56myKTM/62SKCBpXSNLKM4xLM63KDw==",
+    "v": 1,
+    "version": "0.1.1"
+}
