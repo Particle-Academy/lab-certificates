@@ -1,0 +1,20 @@
+{
+    "checks": [
+        "vitest: 52 passed",
+        "typecheck: clean",
+        "lint: clean",
+        "build: passes"
+    ],
+    "commit": "dc5fe39fd9d5173782ed4b7c5172b06b2c28e309",
+    "issued_at": "2027-01-01T17:14:04Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-git-bitbucket-js",
+    "reason": "The access token could be sent unencrypted or kept in an error message",
+    "signature": "Fg0uyDLEfNd+xPVxvUiT+mV4nvC5p/nvlP2PB7225H/202SD7RJANeFfu+zN2Ud3XJbz/8MA3SkZfKDe6XNxBg==",
+    "v": 1,
+    "version": "0.1.2"
+}
