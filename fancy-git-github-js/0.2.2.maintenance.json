@@ -1,0 +1,21 @@
+{
+    "checks": [
+        "vitest: 114 passed",
+        "tsc: clean",
+        "eslint: clean",
+        "build: clean",
+        "npm audit --omit=dev: clean"
+    ],
+    "commit": "8ae5aac726c0d190ae5fe933d5eaa568e1c2e495",
+    "issued_at": "2027-01-01T19:11:49Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-git-github-js",
+    "reason": "Keeps the GitHub token and request contents on the configured HTTPS address",
+    "signature": "q4MwmAstiZ27EMQNxmQ+D4I6J02I5puxPuxW6SrOGKDE6ldn5+8yszd1Md2wLc9nQbl3vgHIWVNhdorUuhStCw==",
+    "v": 1,
+    "version": "0.2.2"
+}
