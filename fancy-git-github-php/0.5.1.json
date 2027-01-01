@@ -1,0 +1,30 @@
+{
+    "benchmarks": [
+        "git-adapter-github"
+    ],
+    "commit": "411fdff37314e5c7eafb00afd2219b580c86ea21",
+    "ecosystem": "packagist",
+    "issued_at": "2027-01-01T19:01:24Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "model_lanes": "counted",
+    "package": "fancy-git-github-php",
+    "paid_runs": 0,
+    "signature": "2js142wmrB/snrmAl4zBi1NKHW2SRSUJfF/HJn2AspVYsqCSxXBx6O6j3VtOUSstemLJbYHEifxgxugnxLj9AQ==",
+    "tests": [
+        {
+            "id": "test-106",
+            "result": "pass",
+            "run_id": 4035
+        },
+        {
+            "id": "test-149",
+            "result": "pass",
+            "run_id": 4036
+        }
+    ],
+    "v": 1,
+    "version": "0.5.1"
+}
