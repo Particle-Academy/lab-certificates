@@ -1,0 +1,20 @@
+{
+    "checks": [
+        "vitest: 1564 passed",
+        "typecheck: clean",
+        "lint: clean",
+        "build: passes"
+    ],
+    "commit": "e808214d54561f8b9fc11bcc2629b6485cfab61b",
+    "issued_at": "2027-01-01T15:19:29Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "5",
+    "package": "react-fancy",
+    "reason": "Deeply nested Markdown could crash or freeze a page, and long text without spaces could make rendering very slow",
+    "signature": "2w7WZuS+l+7mhE88h7Hz8cd4qfBXd4T6t014YU5h6Vxfsj7ObDKsK4aEDf83C0wTnGYfAyuBL/PW89Lm8qhvCg==",
+    "v": 1,
+    "version": "5.72.2"
+}
