@@ -1,0 +1,57 @@
+{
+    "benchmarks": [
+        "git-adapter-bitbucket",
+        "git-adapter-github",
+        "git-adapter-gitlab"
+    ],
+    "commit": "8f3bc35d964fa7c3a69dcf35d5f5de9d9a1f88bf",
+    "ecosystem": "npm",
+    "issued_at": "2027-01-01T16:28:38Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "model_lanes": "counted",
+    "package": "fancy-git-js",
+    "paid_runs": 0,
+    "signature": "q2BxH+52Fk2OHC+Conr+02AlIvtIC3SuYaKQNJaaEQOZbZyGAUvHSdXbnU/7mi03IKkNDT9PofjpNS8LcfkjBg==",
+    "tests": [
+        {
+            "id": "test-103",
+            "result": "pass",
+            "run_id": 3974
+        },
+        {
+            "id": "test-104",
+            "result": "pass",
+            "run_id": 3975
+        },
+        {
+            "id": "test-106",
+            "result": "pass",
+            "run_id": 3976
+        },
+        {
+            "id": "test-125",
+            "result": "pass",
+            "run_id": 3973
+        },
+        {
+            "id": "test-149",
+            "result": "pass",
+            "run_id": 4007
+        },
+        {
+            "id": "test-150",
+            "result": "pass",
+            "run_id": 4009
+        },
+        {
+            "id": "test-151",
+            "result": "pass",
+            "run_id": 4008
+        }
+    ],
+    "v": 1,
+    "version": "0.4.2"
+}
