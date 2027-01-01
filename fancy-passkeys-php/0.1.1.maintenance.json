@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "pest: 140 passed, 356 assertions",
+        "pint: clean",
+        "composer validate --strict: ok"
+    ],
+    "commit": "90c4beb3d6d711c5e679a843df74f69a1583419d",
+    "issued_at": "2027-01-01T15:52:10Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-passkeys-php",
+    "reason": "A passkey registration could be finished for another account or with a key ID that was not the verified one, and sign-in data from strangers could use up the server",
+    "signature": "aczaOxrXh7/RN5Qm0RwDec4ZhBRyx0tM/vd7nkTsOwdVeS/cwwFke/tA17tzV/D4qKHx7YHSHb1NARIrKmY6BA==",
+    "v": 1,
+    "version": "0.1.1"
+}
