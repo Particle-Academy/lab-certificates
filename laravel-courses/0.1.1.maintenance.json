@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "pest: 72 passed, 151 assertions",
+        "pint: clean",
+        "composer validate --strict: ok"
+    ],
+    "commit": "b0a96e4cf0fbb2836acb5a0792770773de0d194c",
+    "issued_at": "2027-01-01T15:17:28Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "laravel-courses",
+    "reason": "Anyone could read draft courses and test answers, learners could enrol in priced courses without paying, and a certificate template could print private account fields",
+    "signature": "qbiEFX7ilyrBSggTbUh0RTCrglfWFO4xlXHJUiH1JdoPo1F4wG98oqN5VZT1gMrVcE39aWyGrDeYtbAUXem+Bg==",
+    "v": 1,
+    "version": "0.1.1"
+}
