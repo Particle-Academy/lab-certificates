@@ -1,0 +1,20 @@
+{
+    "checks": [
+        "vitest: 48 passed",
+        "typecheck: clean",
+        "lint: clean",
+        "build: passes"
+    ],
+    "commit": "e5f6993181cc83cbabf380f781dc04ea3c21050e",
+    "issued_at": "2027-01-01T17:04:59Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-inertia",
+    "reason": "The page rendering server could be reached from other computers",
+    "signature": "RkJs3/GwXJKi71OeTeSCsZeADE1A9qm8znA/dPeqgq9kPavN3FUicYAa27qTWXdHIIdPFxmtZMEpBYbY1+bsBg==",
+    "v": 1,
+    "version": "0.9.8"
+}
