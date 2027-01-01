@@ -1,0 +1,57 @@
+{
+    "benchmarks": [
+        "git-adapter-bitbucket",
+        "git-adapter-github",
+        "git-adapter-gitlab"
+    ],
+    "commit": "cbe354ce3d1b7e43d4a09d7c5209373f358fba14",
+    "ecosystem": "packagist",
+    "issued_at": "2027-01-01T16:27:56Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "model_lanes": "counted",
+    "package": "fancy-git-php",
+    "paid_runs": 0,
+    "signature": "vXOTZP8jnl6lA2L7BzzmIuM+xXryW/WilfC4F0bGWuynMf7Zzr8hUghjKVe3hb6M4uOrSALA7s5ypmy3tcreBg==",
+    "tests": [
+        {
+            "id": "test-103",
+            "result": "pass",
+            "run_id": 3974
+        },
+        {
+            "id": "test-104",
+            "result": "pass",
+            "run_id": 3975
+        },
+        {
+            "id": "test-106",
+            "result": "pass",
+            "run_id": 3976
+        },
+        {
+            "id": "test-125",
+            "result": "pass",
+            "run_id": 3973
+        },
+        {
+            "id": "test-149",
+            "result": "pass",
+            "run_id": 4007
+        },
+        {
+            "id": "test-150",
+            "result": "pass",
+            "run_id": 4009
+        },
+        {
+            "id": "test-151",
+            "result": "pass",
+            "run_id": 4008
+        }
+    ],
+    "v": 1,
+    "version": "0.5.2"
+}
