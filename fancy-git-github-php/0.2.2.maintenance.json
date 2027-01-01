@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "phpunit: 79 passed",
+        "composer audit: clean",
+        "composer validate: strict"
+    ],
+    "commit": "50182f894d5f4f799b191adcf5705a49b450efb7",
+    "issued_at": "2027-01-01T19:01:52Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-git-github-php",
+    "reason": "An app's own downloads failed on a GitHub client shared with the adapter after the 0.2.1 security patch",
+    "signature": "uM9/z0B3K/gAWF2s0ZDHy5mxpAxGAZWXbd9AlEsmmZFuX2sOKnYY38fPHX5SOw/gQPgmeu0PrkkoxVu3K+16CQ==",
+    "v": 1,
+    "version": "0.2.2"
+}
