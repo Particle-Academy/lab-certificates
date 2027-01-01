@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "vitest: 49 passed",
+        "typecheck: clean",
+        "build: passes"
+    ],
+    "commit": "7f807e75b765d101c1002cc7b695619dc4a0129b",
+    "issued_at": "2027-01-01T14:58:40Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-x-files-js",
+    "reason": "A small crafted robots.txt could use up memory or time, stop the check with an error or be answered wrongly, and a value could add its own lines to a generated file",
+    "signature": "PpEK8dS4D/OMCvvNyD5xFXHbrc94wso26t2hHZTf9LxTbbd0ZsNDn0MDhu/0FdX6Y6T0yi4uRx6tVpkqDIflDg==",
+    "v": 1,
+    "version": "0.1.3"
+}
