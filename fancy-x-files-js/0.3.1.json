@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "c82a833b626c7d42ee8e7b3f97172093abe2deb5",
+    "ecosystem": "npm",
+    "issued_at": "2027-01-01T13:27:06Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "model_lanes": "counted",
+    "package": "fancy-x-files-js",
+    "paid_runs": 0,
+    "signature": "HiyAiI27KzipfgGRZgkl0dts29BwNYIqEPk1CJVkxwB66AiVGqGO5KFpJVQe30ETPsJCR79bnHxa9PKA/8HtCA==",
+    "tests": [
+        {
+            "id": "test-122",
+            "result": "pass",
+            "run_id": 3911
+        }
+    ],
+    "v": 1,
+    "version": "0.3.1"
+}
