@@ -8,7 +8,7 @@
     ],
     "commit": "4b4c86d9590cbd0b268a7db4acfc740e2222bb56",
     "ecosystem": "npm",
-    "issued_at": "2027-01-01T14:01:27Z",
+    "issued_at": "2027-01-01T14:04:21Z",
     "judged": "full",
     "key_id": "ed25519:d89aa165109da56c",
     "known_red": [
@@ -23,7 +23,7 @@
     "model_lanes": "counted",
     "package": "react-fancy",
     "paid_runs": 0,
-    "signature": "4Yb9QjneGNXknb4tOB/XrpdaAc7pRDTX4EKJLEpw4LPG5babBJOscLUOUNntodDvO1O190qleQg/PRwuBg0QCQ==",
+    "signature": "Ay588Y4txcilMwtnl3ZYeDzG6vvTplEVUMu2mLfLC8ZAiIR3B1dICsfSwdr3xFE156w6KuqskCT9+MzBoMjmAw==",
     "tests": [
         {
             "id": "test-51",
