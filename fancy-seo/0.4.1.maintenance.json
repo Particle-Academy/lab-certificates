@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "pest: full suite passed",
+        "pint: clean",
+        "composer validate --strict: ok"
+    ],
+    "commit": "b6fa94384fa0411b9ae0bdc25bc954c5ca5ca821",
+    "issued_at": "2027-01-01T16:54:31Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-seo",
+    "reason": "Sitemap values were written without escaping",
+    "signature": "+RZYIrfvE8hhBrI9lFMcYUW8ymvL+G2b29Heafey8G38LnwoUXc0/ppjNKfyI6GiIBan3+VLd3yhLA0KmfYcCQ==",
+    "v": 1,
+    "version": "0.4.1"
+}
