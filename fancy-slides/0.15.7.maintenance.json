@@ -1,0 +1,20 @@
+{
+    "checks": [
+        "vitest: 42 passed",
+        "typecheck: clean",
+        "lint: clean",
+        "build: passes"
+    ],
+    "commit": "d705abdfa6b8a40122f90faeb5d53360e830fe3a",
+    "issued_at": "2027-01-01T17:12:20Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-slides",
+    "reason": "A link on a slide element accepted addresses that are not web addresses",
+    "signature": "o3cOYBIUwOJMxR6LywZjDZ/3xt8vYiiSdsyZY228RkRufVrkkc4osgy5idINYLiApITC/t4erXmVjHKHBuWACw==",
+    "v": 1,
+    "version": "0.15.7"
+}
