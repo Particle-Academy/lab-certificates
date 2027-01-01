@@ -1,0 +1,28 @@
+{
+    "benchmarks": [],
+    "commit": "17d66e2cbfee6fb342904dd7ca5aad1e255852c2",
+    "ecosystem": "npm",
+    "issued_at": "2027-01-01T14:27:49Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "model_lanes": "counted",
+    "package": "holy-sheet-js",
+    "paid_runs": 2,
+    "signature": "7k8V3/Wtqx+lAkg9MkfTkPVDRuYlJOQ3RSGE0752ijLpiugNi8ryr3s1ws3Q4mQPIfnl93Ro9VycQq/Hj6opBw==",
+    "tests": [
+        {
+            "id": "test-6",
+            "result": "pass",
+            "run_id": 3944
+        },
+        {
+            "id": "test-18",
+            "result": "pass",
+            "run_id": 3940
+        }
+    ],
+    "v": 1,
+    "version": "2.20.2"
+}
