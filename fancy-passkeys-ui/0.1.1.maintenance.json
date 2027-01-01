@@ -1,0 +1,20 @@
+{
+    "checks": [
+        "vitest: 93 passed",
+        "typecheck: clean",
+        "lint: clean",
+        "build: passes"
+    ],
+    "commit": "0474d7d753194ba372d9492b0434a98c5d8f3cd2",
+    "issued_at": "2027-01-01T17:08:25Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-passkeys-ui",
+    "reason": "A very long server address could make the page slow",
+    "signature": "xqfT2BmhiOU8krfBaRBN412fr9cTSkGRgWYhqfN8/T2TIm0opkReuWbQVqoJgdmshWQzHFLApxyedYJ6osLfDg==",
+    "v": 1,
+    "version": "0.1.1"
+}
