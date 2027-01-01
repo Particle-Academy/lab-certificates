@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "c8757db2bb9a10c84e34c88a0ebc5a2f11dc79b0",
+    "ecosystem": "npm",
+    "issued_at": "2027-01-01T14:32:07Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "model_lanes": "counted",
+    "package": "fancy-ui-cli",
+    "paid_runs": 0,
+    "signature": "zGdUai4CjBnX6G0A7GkJD1E2znL2qZX6ccVpIkE4OKvJPUi9yLJ3HGzdELgqtiUHS+h5KcxlP8JVxx59xsldBw==",
+    "tests": [
+        {
+            "id": "test-90",
+            "result": "pass",
+            "run_id": 3953
+        }
+    ],
+    "v": 1,
+    "version": "0.9.2"
+}
