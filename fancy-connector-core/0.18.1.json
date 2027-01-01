@@ -1,0 +1,23 @@
+{
+    "benchmarks": [],
+    "commit": "b7bf8a179cbe2bae49894f827fb20027fbe41ef0",
+    "ecosystem": "npm",
+    "issued_at": "2027-01-01T23:59:04Z",
+    "judged": "full",
+    "key_id": "ed25519:d89aa165109da56c",
+    "known_red": [],
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "model_lanes": "counted",
+    "package": "fancy-connector-core",
+    "paid_runs": 0,
+    "signature": "xuWBg259RfA/x5KknWW7iogbVXpofgAAqDSzwuwTsaxnPjEYfLECzy549CyqXbCU+Q76kyaq8o6aP2xVEkPXBg==",
+    "tests": [
+        {
+            "id": "test-111",
+            "result": "pass",
+            "run_id": 4070
+        }
+    ],
+    "v": 1,
+    "version": "0.18.1"
+}
