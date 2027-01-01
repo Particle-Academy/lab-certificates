@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "phpunit: 59 passed",
+        "composer audit: clean",
+        "composer validate: strict"
+    ],
+    "commit": "a73398ecba4ce6ef4186a41bc9f1e2d037fd4d7a",
+    "issued_at": "2027-01-01T17:48:56Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-git-bitbucket-php",
+    "reason": "The access token or a pull request's text could be sent to the wrong place",
+    "signature": "WER3NkGx07xfIfIuHYKmysSLEQyCJqye5RAqyDgprLXHmXIub+wD/y5ojmnDke4D2ISHX2AMP3/OcLYtlN5FBA==",
+    "v": 1,
+    "version": "0.1.2"
+}
