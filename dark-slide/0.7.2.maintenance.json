@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "pest: 219 passed",
+        "pint: clean on the changed files",
+        "marker-file probe: nothing read outside an allowed folder"
+    ],
+    "commit": "0632fbd6f0d0a06388420ed1ff13215635a4192b",
+    "issued_at": "2027-01-01T14:58:19Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "dark-slide",
+    "reason": "A picture named in a deck could read any file the app can read into the finished presentation, and long gradient text could keep the writer busy",
+    "signature": "Tido3xHTvYJ72m0RVJ8YqyY+Zj6ZiBRTAGNzmWxFVGxXXSFtriJ0TmX3AErNfv9Gv5sSavS/Be0dh2QGQxYVDw==",
+    "v": 1,
+    "version": "0.7.2"
+}
