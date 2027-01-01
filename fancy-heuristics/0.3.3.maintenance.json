@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "pest: 221 passed",
+        "pint: clean",
+        "composer validate --strict: ok"
+    ],
+    "commit": "72724d573172ffbcbf05b1f899bc1da5dea032df",
+    "issued_at": "2027-01-01T16:26:56Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-heuristics",
+    "reason": "Stored visitor address hashes could be worked back to the address",
+    "signature": "cDrhqBHanJsh+IN4Li3R3g/xK0TWrGXlR6YEBs9tiwTJc77vTrOy7G3I/KwszDYPdTG//zUEbqYKHIyMRai+Dg==",
+    "v": 1,
+    "version": "0.3.3"
+}
