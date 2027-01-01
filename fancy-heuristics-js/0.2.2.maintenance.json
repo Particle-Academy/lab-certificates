@@ -1,0 +1,20 @@
+{
+    "checks": [
+        "vitest: 144 passed",
+        "typecheck: clean",
+        "lint: clean",
+        "build: passes"
+    ],
+    "commit": "bcd733aa32bce01f4d442f3dbf79d56736d10768",
+    "issued_at": "2027-01-01T15:27:07Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-heuristics-js",
+    "reason": "Page addresses and referrers could be sent with one-time secrets in them",
+    "signature": "gbAnL/f85f29x2CyQaa3EM/DaAkn8aAtzot+e2L5Z6EBdJesSW25qBvEKf69PkYDh2Moq/+xVyyhscYuWQuUAA==",
+    "v": 1,
+    "version": "0.2.2"
+}
