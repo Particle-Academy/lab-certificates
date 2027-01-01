@@ -1,0 +1,18 @@
+{
+    "checks": [
+        "369 tests in 40 files, type check, lint and build pass",
+        "sixty relay probes on the built files pass"
+    ],
+    "commit": "d60c3c19062490374e8b7e1069818969dda67ec8",
+    "issued_at": "2027-01-01T23:38:32Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "agent-integrations",
+    "reason": "Security fixes for the kit 0.4 line: answers of the relay reach only the client that asked, and page text shown to an agent is kept on one line and limited.",
+    "signature": "S1zCOSgjw1gGIk9v1ntenTBNSd69aWMTkgoCBSCDlqsTUALdOway1E/xnE+vdL2hqjCH8TgQ/KBPhJORobfOAg==",
+    "v": 1,
+    "version": "0.36.2"
+}
