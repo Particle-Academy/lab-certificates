@@ -1,0 +1,18 @@
+{
+    "checks": [
+        "pest: 51 passed",
+        "pint: clean"
+    ],
+    "commit": "b55be1ed557d7976641ce86c7b81b76db0ef65e3",
+    "issued_at": "2027-01-01T14:43:53Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "520b785eae700dcbf389435ce65ef8d7cbc22065",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-x-files",
+    "reason": "A small crafted robots.txt could use up memory or time, stop the check with an error or be answered wrongly, and a value could add its own lines to a generated file",
+    "signature": "5dZslCaL2CG2sQU7DxE++BzGknbSqN+b220L2Un2u4cdNaqXjMQmOkdDX0GYhbycnO8HtJY0bMxK7fWzPFV1Dw==",
+    "v": 1,
+    "version": "0.1.2"
+}
