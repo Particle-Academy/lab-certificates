@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "full Pest suite, strict, run locally: 315 passed",
+        "release preflight on this commit",
+        "Composer resolves on PHP 8.2 with Laravel 11 and on PHP 8.4 with Laravel 13"
+    ],
+    "commit": "7165c1d4c726b25dad1710c274616a35f1528118",
+    "issued_at": "2027-01-02T01:55:01Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "laravel-fun-lab",
+    "reason": "Security: the package no longer admits Symfony YAML releases with published advisories. The requirement and a test changed; no source change.",
+    "signature": "8tIU0w1X6KCaath1YsYffi6J3Hh0NC+kTS0qi4FS13KK4yOVznsaidrxKvaHa77ZToK5h8HPpISRzYdHLj7dDQ==",
+    "v": 1,
+    "version": "0.5.1"
+}
