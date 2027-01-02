@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "full test suite, types and build, run locally: 41 passed",
+        "release preflight on this commit",
+        "npm refuses Axios 1.20.0 and accepts 1.21.0"
+    ],
+    "commit": "3260301c458cc6a8719946ef07f1cd68e9efafc9",
+    "issued_at": "2027-01-02T01:56:15Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "classroom",
+    "reason": "Security: Axios 1.21.0 or later is required, which has the fix for GHSA-6746-99mh-37fc. The requirement and a test changed; no source change.",
+    "signature": "MkoaVQWY2JdWi/skmzDfdxv4wAy+yRmOdULu9WLt24FqncTBny+IPAxI0K9l3OVl4HhVCHWqiMHFYCSd9GdmAw==",
+    "v": 1,
+    "version": "0.4.4"
+}
