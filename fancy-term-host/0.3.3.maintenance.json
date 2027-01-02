@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "full test suite, types and build, run locally on Windows: 198 passed, 6 platform skips",
+        "release preflight on this commit",
+        "real Windows terminals in both backends, including a Microsoft Store program"
+    ],
+    "commit": "0a8f8c6432344a835554591457c14f59b8af155c",
+    "issued_at": "2027-01-02T02:09:40Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-term-host",
+    "reason": "Security: on Windows a program named without a path is found only in the system folders and the absolute entries of PATH. Programs from the Microsoft Store keep working.",
+    "signature": "wN2yZKSYmJFsz94gLPlj8h9eE5RVITrbZ6xqiCzadabIz5kf4HNFYZAJy88EP9ijBSlXrd+05Yu2FGSSa9z6DA==",
+    "v": 1,
+    "version": "0.3.3"
+}
