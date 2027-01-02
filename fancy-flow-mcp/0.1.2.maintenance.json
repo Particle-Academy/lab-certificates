@@ -1,0 +1,19 @@
+{
+    "checks": [
+        "full Pest suite, strict, run locally with laravel/mcp 0.9.7 and with 1.2.1: 42 passed each",
+        "release preflight on this commit",
+        "Composer resolves on Laravel 11, 12 and 13"
+    ],
+    "commit": "8b39e0f7a841a97e3fa575b0e9d585738626165d",
+    "issued_at": "2027-01-02T02:16:57Z",
+    "key_id": "ed25519:d89aa165109da56c",
+    "kind": "maintenance-exception",
+    "lab_commit": "b8bc5827d528b4a819fa4f598eac2e6dfd653bd7",
+    "lab_tests": 0,
+    "line": "0.4",
+    "package": "fancy-flow-mcp",
+    "reason": "Security: apps on Laravel 12 and 13 can take the fixed laravel/mcp 1.2.1. Only the allowed versions and a test changed; Laravel 11 keeps working.",
+    "signature": "4mx22+MJbNCEwSSb511AC/ys8dgRfxbQuOlAASoB4we7qvEUNUUsm4fNf+s2fHoqsRBAmjeoqRLXGh0mf3QYDQ==",
+    "v": 1,
+    "version": "0.1.2"
+}
